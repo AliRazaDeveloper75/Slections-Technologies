@@ -12,14 +12,14 @@ const sections = [
     title: 'Your Rights',
     body: [
       [
-        'Right to be informed — to know what data we collect and how we use it.',
-        'Right of access — to receive a copy of the personal data we hold about you.',
-        'Right to rectification — to have incorrect or incomplete data corrected.',
-        'Right to erasure — to have your data deleted when we no longer need it.',
-        'Right to restrict processing — to ask us to pause using your data.',
-        'Right to data portability — to receive your data in a common, machine-readable format.',
-        'Right to object — to stop us using your data for marketing or based on legitimate interests.',
-        'Rights about automated decisions — we do not make decisions about you using fully automated processing.',
+        'Right to be informed: to know what data we collect and how we use it.',
+        'Right of access: to receive a copy of the personal data we hold about you.',
+        'Right to rectification: to have incorrect or incomplete data corrected.',
+        'Right to erasure: to have your data deleted when we no longer need it.',
+        'Right to restrict processing: to ask us to pause using your data.',
+        'Right to data portability: to receive your data in a common, machine-readable format.',
+        'Right to object: to stop us using your data for marketing or based on legitimate interests.',
+        'Rights about automated decisions: we do not make decisions about you using fully automated processing.',
       ],
     ],
   },
@@ -47,7 +47,7 @@ const sections = [
         'Tell you without delay if we become aware of a data breach affecting your data.',
         'Delete or return the data when our work ends, if you ask us to.',
       ],
-      'We are happy to sign a Data Processing Agreement (DPA) with you — just ask.',
+      'We are happy to sign a Data Processing Agreement (DPA) with you, just ask.',
     ],
   },
   {
@@ -66,7 +66,7 @@ const sections = [
 
 const summary = [
   'You can see, correct, move or delete your personal data at any time.',
-  'Just email us — requests are free and answered within one month.',
+  'Just email us: requests are free and answered within one month.',
   'When we build systems for your business, we act as your data processor.',
   'We will sign a Data Processing Agreement with you on request.',
 ]

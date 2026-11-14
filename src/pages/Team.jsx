@@ -40,7 +40,7 @@ const expertise = [
   {
     icon: HiOutlineClipboardCheck,
     title: 'Project Management',
-    desc: 'Your single point of contact — keeping scope, timelines and communication on track.',
+    desc: 'Your single point of contact, keeping scope, timelines and communication on track.',
     color: 'text-rose-500',
     bg: 'bg-rose-400/10',
   },
@@ -90,7 +90,7 @@ export default function Team() {
     <>
       <SEO
         title="Our Team | Developers, Designers & Marketers"
-        description="Meet the Selections Technologies team — developers, designers, SEO and marketing specialists in Croydon, UK, who build and grow websites, stores and apps for businesses."
+        description="Meet the Selections Technologies team, developers, designers, SEO and marketing specialists in Croydon, UK, who build and grow websites, stores and apps for businesses."
         keywords="Selections Technologies team, web developers Croydon, UK web design team, digital marketing team UK"
         canonical="/team"
       />
@@ -127,7 +127,7 @@ export default function Team() {
                 Meet the People <span className="text-gradient">Leading Your Project</span>
               </h2>
               <p className="mt-4 max-w-2xl mx-auto text-slate-500">
-                Real people you can reach directly — not a faceless agency.
+                Real people you can reach directly, not a faceless agency.
               </p>
             </div>
             <div className="flex flex-wrap justify-center gap-6 lg:gap-8">

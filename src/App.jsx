@@ -42,7 +42,7 @@ const structuredData = {
       logo: {
         '@type': 'ImageObject',
         url: `${BASE}/logo.png`,
-        width: 600,
+        width: 638,
         height: 120,
       },
       image: `${BASE}/og-image.png`,
@@ -134,14 +134,6 @@ const structuredData = {
       description: "UK's trusted IT company for web development and digital solutions",
       inLanguage: 'en-US',
       publisher: { '@id': `${BASE}/#organization` },
-      potentialAction: {
-        '@type': 'SearchAction',
-        target: {
-          '@type': 'EntryPoint',
-          urlTemplate: `${BASE}/?s={search_term_string}`,
-        },
-        'query-input': 'required name=search_term_string',
-      },
     },
   ],
 }

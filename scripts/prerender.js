@@ -9,7 +9,7 @@ const distDir = path.join(root, 'dist')
 const serverEntry = path.join(root, 'dist-server', 'entry-server.js')
 
 const template = fs.readFileSync(path.join(distDir, 'index.html'), 'utf8')
-const { render, routes } = await import(pathToFileURL(serverEntry).href)
+const { render, routes, lastmod } = await import(pathToFileURL(serverEntry).href)
 
 // Preload the self-hosted Latin font so text renders in Inter without a late swap
 const font = fs.readdirSync(path.join(distDir, 'assets')).find((f) => /^inter-latin-wght-normal.*\.woff2$/.test(f))
@@ -49,7 +49,6 @@ for (const url of routes) {
 
 // Sitemap is generated from the same route list so new pages are never missed
 const SITE = 'https://selectionstechnologies.com'
-const today = new Date().toISOString().slice(0, 10)
 const priority = (url) => {
   if (url === '/') return '1.0'
   if (url === '/services' || url === '/pricing' || url.startsWith('/services/')) return '0.9'
@@ -62,8 +61,7 @@ ${routes
   .filter((url) => url !== '/404')
   .map((url) => `  <url>
     <loc>${SITE}${url === '/' ? '/' : url}</loc>
-    <lastmod>${today}</lastmod>
-    <priority>${priority(url)}</priority>
+${lastmod[url] ? `    <lastmod>${lastmod[url]}</lastmod>\n` : ''}    <priority>${priority(url)}</priority>
   </url>`)
   .join('\n')}
 </urlset>

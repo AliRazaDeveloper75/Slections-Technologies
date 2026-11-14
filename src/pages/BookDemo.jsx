@@ -110,7 +110,7 @@ export default function BookDemo() {
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify({
           access_key: WEB3FORMS_KEY,
-          subject: `New Demo Booking: ${form.name} — ${formatDate(date)}, ${formatSlot(slot)}`,
+          subject: `New Demo Booking: ${form.name} | ${formatDate(date)}, ${formatSlot(slot)}`,
           from_name: 'Selections Technologies Website',
           'Requested date': formatDate(date),
           'Requested time': `${formatSlot(slot)} (${timeZone || 'visitor local time'})`,
@@ -155,15 +155,15 @@ export default function BookDemo() {
               Book Your <span className="bg-gradient-to-r from-brand-blue to-indigo-500 bg-clip-text text-transparent">Free Demo</span>
             </h1>
             <p className="mt-4 max-w-xl mx-auto text-slate-600 text-lg">
-              Pick a date and time that suits you — we'll confirm your slot by email or WhatsApp.
+              Pick a date and time that suits you, we'll confirm your slot by email or WhatsApp.
             </p>
           </div>
 
           <div className="grid lg:grid-cols-[0.85fr_1.4fr] overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-2xl shadow-blue-900/10">
-            {/* Left — meeting details */}
+            {/* Left - meeting details */}
             <aside className="border-b lg:border-b-0 lg:border-r border-slate-100">
               <div className="flex items-center justify-center border-b border-slate-100 bg-surface px-8 py-8">
-                <img src={logo} alt="Selections Technologies" className="h-14 w-auto object-contain" width="230" height="56" />
+                <img src={logo} alt="Selections Technologies" className="h-14 w-auto object-contain" width="297" height="56" />
               </div>
               <div className="p-8">
                 <p className="text-sm font-semibold text-slate-500">Selections Technologies</p>
@@ -175,7 +175,7 @@ export default function BookDemo() {
                   </li>
                   <li className="flex items-start gap-3">
                     <HiOutlineVideoCamera size={20} className="mt-0.5 shrink-0 text-brand-blue" />
-                    Video call or WhatsApp — details shared when we confirm
+                    Video call or WhatsApp: details shared when we confirm
                   </li>
                   {date && slot && (
                     <li className="flex items-start gap-3 text-brand-blue font-semibold">
@@ -222,7 +222,7 @@ export default function BookDemo() {
               </div>
             </aside>
 
-            {/* Right — steps */}
+            {/* Right - steps */}
             <div className="p-6 sm:p-8 min-h-[34rem]">
               {!mounted && <div className="h-full min-h-[28rem] animate-pulse rounded-2xl bg-slate-100" />}
 
@@ -410,7 +410,7 @@ export default function BookDemo() {
                     {loading ? 'Sending...' : 'Request Demo'}
                   </button>
                   <p className="mt-3 text-center text-xs text-slate-400">
-                    This is a request — we'll confirm your slot or suggest another time.
+                    This is a request: we'll confirm your slot or suggest another time.
                   </p>
                 </form>
               )}

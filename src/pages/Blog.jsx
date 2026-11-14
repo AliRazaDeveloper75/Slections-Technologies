@@ -80,7 +80,7 @@ export default function Blog() {
               Our <span className="text-gradient">Blog</span>
             </m.h1>
             <m.p variants={fadeUp} className="max-w-xl mx-auto text-slate-400 text-lg leading-relaxed">
-              Expert guides on web development, SEO, digital marketing, and e-commerce — written specifically for UK businesses.
+              Expert guides on web development, SEO, digital marketing, and e-commerce, written specifically for UK businesses.
             </m.p>
           </m.div>
         </div>

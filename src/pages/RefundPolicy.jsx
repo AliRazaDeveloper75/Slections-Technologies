@@ -4,7 +4,7 @@ const sections = [
   {
     title: 'Our Approach',
     body: [
-      'We want every client to be happy with their project. If something is not right, please talk to us first — most problems can be fixed quickly without anyone needing to cancel.',
+      'We want every client to be happy with their project. If something is not right, please talk to us first, most problems can be fixed quickly without anyone needing to cancel.',
       'Because our services are custom work carried out by our team, refunds are based on how much work has been completed at the time you cancel. This page explains exactly how that works.',
     ],
   },
@@ -17,7 +17,7 @@ const sections = [
         'Mid-project: if you cancel after the deposit stage, you pay for the work completed up to the cancellation date. If you have paid more than that, we refund the difference.',
         'After delivery or go-live: once a project has been delivered and approved, payments are non-refundable. Any bugs in our work are still fixed under our 30-day free support period.',
       ],
-      'Example: on a £1,000 website with a £500 deposit, if you cancel when around 70% of the work is done, the amount due is £700 — so you would pay the remaining £200.',
+      'Example: on a £1,000 website with a £500 deposit, if you cancel when around 70% of the work is done, the amount due is £700, so you would pay the remaining £200.',
     ],
   },
   {
@@ -82,7 +82,7 @@ export default function RefundPolicy() {
           'Clear cancellation and refund rules for website projects, monthly services and training courses at Selections Technologies, UK.',
       }}
       title="Refund Policy"
-      intro="Simple, fair rules for cancellations and refunds — so you always know where you stand."
+      intro="Simple, fair rules for cancellations and refunds, so you always know where you stand."
       summary={summary}
       sections={sections}
     />

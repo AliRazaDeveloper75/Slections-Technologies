@@ -12,7 +12,7 @@ const courses = [
     id: 1,
     icon: FaShopify,
     title: 'Shopify Store Development',
-    badge: 'Beginner – Advanced',
+    badge: 'Beginner to Advanced',
     price: '$149',
     duration: '12-16 Weeks',
     tagline: 'Build & launch professional Shopify stores from scratch.',
@@ -31,8 +31,8 @@ const courses = [
       'Live project: fully functional store',
     ],
     description:
-      'Master Shopify from zero to a live, revenue-ready store. You will learn theme customisation, product management, payment & shipping configuration, app integrations, and SEO — finishing with a real store you can sell immediately. Perfect for entrepreneurs, freelancers, and agencies.',
-    level: 'Beginner – Advanced',
+      'Master Shopify from zero to a live, revenue-ready store. You will learn theme customisation, product management, payment & shipping configuration, app integrations, and SEO, finishing with a real store you can sell immediately. Perfect for entrepreneurs, freelancers, and agencies.',
+    level: 'Beginner to Advanced',
     language: 'English / Urdu',
     format: '100% Online (recorded + live sessions)',
     certificate: true,
@@ -89,7 +89,7 @@ const courses = [
       '3 real client-ready projects',
     ],
     description:
-      'Learn modern web development accelerated by AI tools. Perfect for beginners — go from zero to building professional, responsive websites in just 8 weeks. Using tools like Cursor, v0.dev, and ChatGPT you will work smarter, not harder, and build a portfolio ready for freelancing or employment.',
+      'Learn modern web development accelerated by AI tools. Perfect for beginners, go from zero to building professional, responsive websites in just 8 weeks. Using tools like Cursor, v0.dev, and ChatGPT you will work smarter, not harder, and build a portfolio ready for freelancing or employment.',
     level: 'Beginner',
     language: 'English / Urdu',
     format: '100% Online (recorded + live sessions)',
@@ -99,10 +99,10 @@ const courses = [
     id: 4,
     icon: FaWordpress,
     title: 'WordPress Development with AI',
-    badge: 'Beginner – Intermediate',
+    badge: 'Beginner to Intermediate',
     price: '$149',
     duration: '12-16 Weeks',
-    tagline: 'Build stunning WordPress websites — powered by AI.',
+    tagline: 'Build stunning WordPress websites, powered by AI.',
     color: 'from-sky-500/20 to-sky-600/5',
     border: 'border-sky-500/20 hover:border-sky-500/50',
     iconColor: 'text-sky-400',
@@ -118,8 +118,8 @@ const courses = [
       'Client project walkthrough',
     ],
     description:
-      'Become a professional WordPress developer using AI to speed up every step — design, content, and deployment. Learn Elementor, WooCommerce, SEO plugins, and AI content tools. Start taking freelance clients by the end of week 6.',
-    level: 'Beginner – Intermediate',
+      'Become a professional WordPress developer using AI to speed up every step, design, content, and deployment. Learn Elementor, WooCommerce, SEO plugins, and AI content tools. Start taking freelance clients by the end of week 6.',
+    level: 'Beginner to Intermediate',
     language: 'English / Urdu',
     format: '100% Online (recorded + live sessions)',
     certificate: true,
@@ -128,7 +128,7 @@ const courses = [
     id: 5,
     icon: FaChartLine,
     title: 'Digital Marketing',
-    badge: 'Beginner – Advanced',
+    badge: 'Beginner to Advanced',
     price: '$129',
     duration: '12-16 Weeks',
     tagline: 'Master the full digital marketing spectrum.',
@@ -148,7 +148,7 @@ const courses = [
     ],
     description:
       'The complete digital marketing course covering SEO, social media, email marketing, content strategy, and analytics. Learn how brands grow online and build a freelance career or in-house career in one of the fastest-growing fields worldwide.',
-    level: 'Beginner – Advanced',
+    level: 'Beginner to Advanced',
     language: 'English / Urdu',
     format: '100% Online (recorded + live sessions)',
     certificate: true,
@@ -157,7 +157,7 @@ const courses = [
     id: 6,
     icon: MdStorefront,
     title: 'E-Commerce Website Management',
-    badge: 'Beginner – Intermediate',
+    badge: 'Beginner to Intermediate',
     price: '$129',
     duration: '12-16 Weeks',
     tagline: 'Run and scale an ecommerce business like a pro.',
@@ -176,8 +176,8 @@ const courses = [
       'Scaling with paid ads',
     ],
     description:
-      'Learn everything needed to manage a thriving ecommerce store — from product listings and fulfilment to analytics and scaling with ads. Ideal for store owners, virtual assistants, and anyone wanting a high-income remote skill.',
-    level: 'Beginner – Intermediate',
+      'Learn everything needed to manage a thriving ecommerce store, from product listings and fulfilment to analytics and scaling with ads. Ideal for store owners, virtual assistants, and anyone wanting a high-income remote skill.',
+    level: 'Beginner to Intermediate',
     language: 'English / Urdu',
     format: '100% Online (recorded + live sessions)',
     certificate: true,
@@ -186,7 +186,7 @@ const courses = [
     id: 7,
     icon: MdSearch,
     title: 'Search Engine Optimisation (SEO)',
-    badge: 'Beginner – Advanced',
+    badge: 'Beginner to Advanced',
     price: '$119',
     duration: '12-16 Weeks',
     tagline: 'Rank #1 on Google with proven SEO strategies.',
@@ -205,8 +205,8 @@ const courses = [
       'Live website audit & fixes',
     ],
     description:
-      'Rank websites on Google with white-hat SEO strategies that actually work in 2025. From keyword research to technical audits and link building — you will run complete SEO campaigns and offer SEO as a high-paying freelance service worldwide.',
-    level: 'Beginner – Advanced',
+      'Rank websites on Google with white-hat SEO strategies that actually work in 2025. From keyword research to technical audits and link building, you will run complete SEO campaigns and offer SEO as a high-paying freelance service worldwide.',
+    level: 'Beginner to Advanced',
     language: 'English / Urdu',
     format: '100% Online (recorded + live sessions)',
     certificate: true,
@@ -244,7 +244,7 @@ const courses = [
     id: 9,
     icon: MdDesignServices,
     title: 'Graphic Designing with AI',
-    badge: 'Beginner – Intermediate',
+    badge: 'Beginner to Intermediate',
     price: '$99',
     duration: '12-16 Weeks',
     tagline: 'Design stunning visuals using Canva, Figma & AI tools.',
@@ -263,8 +263,8 @@ const courses = [
       'Freelancing on Fiverr & Upwork',
     ],
     description:
-      'Create professional graphics, logos, social media posts, and UI designs using the best AI-powered tools available. From Canva to Midjourney, you will build a strong portfolio and start earning as a graphic designer globally — even with zero experience.',
-    level: 'Beginner – Intermediate',
+      'Create professional graphics, logos, social media posts, and UI designs using the best AI-powered tools available. From Canva to Midjourney, you will build a strong portfolio and start earning as a graphic designer globally, even with zero experience.',
+    level: 'Beginner to Intermediate',
     language: 'English / Urdu',
     format: '100% Online (recorded + live sessions)',
     certificate: true,
@@ -273,7 +273,7 @@ const courses = [
     id: 10,
     icon: FaMeta,
     title: 'Meta & Google Ads Specialist',
-    badge: 'Beginner – Advanced',
+    badge: 'Beginner to Advanced',
     price: '$129',
     duration: '12-16 Weeks',
     tagline: 'Run profitable ad campaigns on Meta & Google.',
@@ -292,8 +292,8 @@ const courses = [
       'Live ad account walkthrough',
     ],
     description:
-      'Become a certified paid ads specialist managing real budgets on Meta (Facebook & Instagram) and Google. Learn audience targeting, ad copywriting, pixel tracking, and campaign optimisation — and charge clients $500–$2000/month managing their ads remotely.',
-    level: 'Beginner – Advanced',
+      'Become a certified paid ads specialist managing real budgets on Meta (Facebook & Instagram) and Google. Learn audience targeting, ad copywriting, pixel tracking, and campaign optimisation, and charge clients $500-$2000/month managing their ads remotely.',
+    level: 'Beginner to Advanced',
     language: 'English / Urdu',
     format: '100% Online (recorded + live sessions)',
     certificate: true,
@@ -481,7 +481,7 @@ export default function Courses() {
                     </div>
                   </div>
 
-                  {/* ── Level Badge — sits between banner and body ── */}
+                  {/* ── Level Badge - sits between banner and body ── */}
                   <div className="flex justify-center -mt-5 relative z-10 px-4">
                     <span
                       className="px-5 py-2 bg-white text-xs font-bold rounded-full shadow-lg border border-slate-100 whitespace-nowrap"
@@ -538,7 +538,7 @@ export default function Courses() {
             <h2 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">
               Why Learn with <span className="text-gradient">Selections Technologies?</span>
             </h2>
-            <p className="text-slate-400 max-w-xl mx-auto text-sm">Real skills. Real projects. Real results — for students and professionals worldwide.</p>
+            <p className="text-slate-400 max-w-xl mx-auto text-sm">Real skills. Real projects. Real results, for students and professionals worldwide.</p>
           </m.div>
 
           <m.div
@@ -552,7 +552,7 @@ export default function Courses() {
               { icon: '👨‍💻', title: 'Industry Experts', desc: 'Taught by working professionals with real-world project experience.' },
               { icon: '🎯', title: 'Project-Based', desc: 'Every course ends with a portfolio-ready live project you built yourself.' },
               { icon: '🌍', title: 'Worldwide Access', desc: 'Enroll from anywhere. Content in English and Urdu for maximum clarity.' },
-              { icon: '💬', title: 'Lifetime Support', desc: 'Ask questions anytime — via WhatsApp, email, or community group.' },
+              { icon: '💬', title: 'Lifetime Support', desc: 'Ask questions anytime via WhatsApp, email, or community group.' },
             ].map(({ icon, title, desc }, i) => (
               <m.div
                 key={title}

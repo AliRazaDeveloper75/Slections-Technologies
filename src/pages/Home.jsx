@@ -42,6 +42,7 @@ import CountUp from '../components/CountUp'
 import PricingPlans from '../components/PricingPlans'
 import { team } from '../data/team'
 import { services as allServices } from '../data/services'
+import { latestGuides } from '../data/blogIndex'
 
 const BASE = 'https://selectionstechnologies.com'
 
@@ -65,7 +66,7 @@ const faqLd = {
       name: 'How much does a website cost in the UK?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'At Selections Technologies, a basic business website starts from £250. WordPress sites range from £400–£1,500. E-commerce stores start from £800. Custom web apps from £2,000. Contact us for a free custom quote tailored to your needs.',
+        text: 'At Selections Technologies, a basic business website starts from £250. WordPress sites range from £400-£1,500. E-commerce stores start from £800. Custom web apps from £2,000. Contact us for a free custom quote tailored to your needs.',
       },
     },
     {
@@ -73,7 +74,7 @@ const faqLd = {
       name: 'How long does it take to build a website?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'A basic landing page takes 3–5 days. A WordPress or Shopify store takes 7–14 days. Custom web applications take 4–8 weeks. We provide a clear timeline before starting any project.',
+        text: 'A basic landing page takes 3-5 days. A WordPress or Shopify store takes 7-14 days. Custom web applications take 4-8 weeks. We provide a clear timeline before starting any project.',
       },
     },
     {
@@ -273,7 +274,7 @@ const trustPoints = [
 const quoteSteps = [
   { title: 'Tell us your idea', desc: 'Share a few details about your business and project.' },
   { title: 'Free consultation & quote', desc: 'We talk it through and send you a clear proposal.' },
-  { title: 'We build & launch', desc: 'Your project goes live — with support after launch.' },
+  { title: 'We build & launch', desc: 'Your project goes live, with support after launch.' },
 ]
 
 function Orb({ className }) {
@@ -509,7 +510,7 @@ export default function Home() {
     <>
       <SEO
         title="Web Development & IT Solutions UK"
-        description="Selections Technologies — a trusted UK IT company for web development, WordPress, Shopify, mobile apps, digital marketing, graphic design, SEO & custom software. Affordable. Professional. Trusted."
+        description="Selections Technologies is a trusted UK IT company for web development, WordPress, Shopify, mobile apps, digital marketing, graphic design, SEO & custom software. Affordable. Professional. Trusted."
         keywords="Selections Technologies, Selection Technologies, Selections Tech, Selection Tech, web developer UK, web developer, web development company, website design UK, software house UK, IT company UK, mobile app development, digital marketing UK, graphic design UK, Shopify developer UK, WordPress developer UK, ecommerce website UK, SEO services UK, social media marketing, logo design, UI UX design, IT consulting, digital transformation, React developer UK, best IT company UK, affordable web development, custom software development, tech company UK, startup website, business website UK"
         canonical="/"
         ogType="website"
@@ -576,7 +577,7 @@ export default function Home() {
               </div>
             </div>
 
-            {/* Visual — shown above the text on phones, beside it on large screens */}
+            {/* Visual - shown above the text on phones, beside it on large screens */}
             <div className="order-first lg:order-none motion-safe:animate-fade-up [animation-delay:200ms]">
               <HeroLaptop />
             </div>
@@ -653,7 +654,7 @@ export default function Home() {
                 <span className="text-cyan-300">Modern Businesses</span>
               </h2>
               <p className="text-blue-100 text-base leading-relaxed mb-8">
-                From concept to deployment, we deliver full-cycle digital solutions — beautifully designed,
+                From concept to deployment, we deliver full-cycle digital solutions, beautifully designed,
                 rigorously tested, and built to scale.
               </p>
               <Link
@@ -699,7 +700,7 @@ export default function Home() {
         <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
 
-            {/* Left — pitch */}
+            {/* Left - pitch */}
             <m.div
               initial="hidden"
               whileInView="visible"
@@ -723,7 +724,7 @@ export default function Home() {
                 variants={fadeUp}
                 className="text-slate-400 text-base leading-relaxed mb-6"
               >
-                Tell us about your project and we'll get back to you with a detailed proposal — no commitment, no cost.
+                Tell us about your project and we'll get back to you with a detailed proposal, no commitment, no cost.
               </m.p>
 
               <m.ul variants={fadeUp} className="flex flex-wrap gap-2 mb-10">
@@ -774,7 +775,7 @@ export default function Home() {
               </m.div>
             </m.div>
 
-            {/* Right — form */}
+            {/* Right - form */}
             <m.div
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -916,7 +917,7 @@ export default function Home() {
 
                       <p className="flex items-center justify-center gap-1.5 text-center text-xs text-slate-400">
                         <HiOutlineLockClosed size={13} />
-                        Your details are safe. No spam — we'll only contact you about your project.
+                        Your details are safe. No spam, we'll only contact you about your project.
                       </p>
                     </form>
                   </>
@@ -948,7 +949,7 @@ export default function Home() {
               What Our <span className="text-gradient">Clients Say</span>
             </h2>
             <p className="mt-4 max-w-xl mx-auto text-slate-500 text-base">
-              Real feedback from real clients — businesses we've helped grow with our digital solutions.
+              Real feedback from real clients, businesses we've helped grow with our digital solutions.
             </p>
             {/* Overall rating */}
             <div className="flex items-center justify-center gap-2 mt-5 flex-wrap">
@@ -1016,6 +1017,48 @@ export default function Home() {
               </m.div>
             ))}
           </m.div>
+        </div>
+      </section>
+
+      {/* ─── Latest Guides (internal links to newest blog posts) ─── */}
+      <section className="py-24 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-10">
+            <div className="max-w-2xl">
+              <span className="inline-block px-4 py-1.5 rounded-full bg-brand-blue/10 text-blue-700 text-xs font-semibold tracking-widest uppercase mb-4">
+                Latest Guides
+              </span>
+              <h2 className="text-3xl sm:text-4xl font-extrabold text-navy leading-tight">
+                Insights on <span className="text-gradient">AI, SEO &amp; Software</span>
+              </h2>
+            </div>
+            <Link to="/blog" className="inline-flex items-center gap-1.5 text-brand-blue font-semibold text-sm hover:gap-2.5 transition-all shrink-0">
+              View all articles <HiArrowRight />
+            </Link>
+          </div>
+          <div className="grid md:grid-cols-3 gap-6">
+            {latestGuides(3).map((g) => (
+              <Link
+                key={g.slug}
+                to={`/blog/${g.slug}`}
+                className="group flex flex-col overflow-hidden rounded-2xl bg-white border border-slate-200 hover:border-brand-blue/30 hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
+              >
+                <span className="block h-2" style={{ background: g.coverGradient }} />
+                <span className="flex flex-1 flex-col p-6">
+                  <span className="mb-3 flex items-center gap-2 text-xs text-slate-500">
+                    <span className="font-semibold text-brand-blue">{g.category}</span>
+                    <span>·</span>
+                    <HiOutlineClock className="w-3.5 h-3.5" /> {g.readTime}
+                  </span>
+                  <span className="block text-lg font-bold text-navy leading-snug mb-2 group-hover:text-brand-blue transition-colors">{g.title}</span>
+                  <span className="block text-sm text-slate-500 leading-relaxed line-clamp-3 mb-4">{g.excerpt}</span>
+                  <span className="mt-auto inline-flex items-center gap-1.5 text-sm font-semibold text-brand-blue group-hover:gap-3 transition-all">
+                    Read the guide <HiArrowRight />
+                  </span>
+                </span>
+              </Link>
+            ))}
+          </div>
         </div>
       </section>
 

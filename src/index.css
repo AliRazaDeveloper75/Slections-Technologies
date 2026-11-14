@@ -65,7 +65,7 @@
     background-size: 60px 60px;
   }
 
-  /* Content visibility for off-screen sections — improves LCP */
+  /* Content visibility for off-screen sections - improves LCP */
   .lazy-section {
     content-visibility: auto;
     contain-intrinsic-size: 0 500px;

@@ -1,4 +1,6 @@
 import { Link } from 'react-router-dom'
+import { blogIndex } from '../data/blogIndex'
+import { services as allServices } from '../data/services'
 import { FaFacebookF, FaLinkedinIn, FaInstagram, FaWhatsapp } from 'react-icons/fa'
 import { MdEmail, MdLocationOn } from 'react-icons/md'
 import { HiArrowRight } from 'react-icons/hi'
@@ -18,15 +20,18 @@ const quickLinks = [
   { to: '/blog', label: 'Blog' },
 ]
 
+// Column order follows Search Console demand; every other service is in the "More services" row
 const services = [
+  { to: '/services/crm-development', label: 'Bespoke CRM Development' },
+  { to: '/services/custom-software-development', label: 'Custom Software Development' },
+  { to: '/services/ai-chatbot-development', label: 'AI Chatbot Development' },
   { to: '/services/ai-automation', label: 'AI Automation' },
   { to: '/services/web-development', label: 'Web Development' },
   { to: '/services/shopify-development', label: 'Shopify Store Development' },
-  { to: '/services/wordpress-development', label: 'WordPress Development' },
-  { to: '/services/mobile-app-development', label: 'Mobile App Development' },
   { to: '/services/seo', label: 'SEO Services' },
-  { to: '/services/digital-marketing', label: 'Digital Marketing' },
 ]
+const columnSlugs = new Set(services.map((l) => l.to.split('/').pop()))
+const moreServices = allServices.filter((sv) => !columnSlugs.has(sv.slug))
 
 const supportLinks = [
   { to: '/contact', label: 'Contact Us' },
@@ -34,17 +39,8 @@ const supportLinks = [
   ...legalPages.map(({ to, label }) => ({ to, label })),
 ]
 
-// Short titles kept here (not imported from blogs.js) so article content stays out of
-// the main bundle. Slugs must match src/data/blogs.js.
-const latestBlogs = [
-  { to: '/blog/how-to-build-shopify-store-in-pakistan-2025', label: 'Build a Shopify Store in Pakistan' },
-  { to: '/blog/how-much-does-a-website-cost-in-pakistan', label: 'How Much Does a Website Cost?' },
-  { to: '/blog/how-to-rank-website-on-google-in-pakistan', label: 'How to Rank on Google' },
-  { to: '/blog/ai-chatbots-for-business-pakistan-2025', label: 'AI Chatbots for Business' },
-  { to: '/blog/wordpress-vs-shopify-which-is-better-for-pakistan', label: 'WordPress vs Shopify' },
-  { to: '/blog/best-digital-marketing-strategies-for-pakistani-businesses', label: 'Digital Marketing Strategies' },
-  { to: '/blog/website-security-essentials-pakistani-businesses', label: 'Website Security Essentials' },
-]
+// Newest posts come from the lightweight index, so new blogs appear here automatically
+const latestBlogs = blogIndex.slice(0, 7).map((b) => ({ to: `/blog/${b.slug}`, label: b.shortTitle }))
 
 const contacts = [
   { title: 'Email Us', icon: MdEmail, lines: [{ text: 'info@selectionstechnologies.com', href: 'mailto:info@selectionstechnologies.com' }] },
@@ -101,7 +97,7 @@ export default function Footer() {
           <div className="lg:col-span-4">
             <Link to="/" className="inline-block mb-5">
               <div className="bg-white rounded-xl px-4 py-2 inline-block shadow-sm">
-                <img src={logo} alt="Selections Technologies — IT Company Croydon UK" className="h-10 w-auto object-contain" width="180" height="40" loading="lazy" />
+                <img src={logo} alt="Selections Technologies | IT Company Croydon UK" className="h-10 w-auto object-contain" width="212" height="40" loading="lazy" />
               </div>
             </Link>
             <p className="text-sm leading-relaxed text-slate-400 mb-6 max-w-md">
@@ -158,7 +154,21 @@ export default function Footer() {
           <LinkColumn title="Latest Blogs" links={latestBlogs} viewAll={{ to: '/blog', label: 'View all articles' }} />
         </div>
 
-        {/* Bottom bar — centred so the floating buttons in the corners never cover it */}
+        {/* More services: keeps every service page one click from every page */}
+        <nav aria-label="More services" className="border-t border-white/10 py-6 flex flex-wrap items-center justify-center gap-x-2 gap-y-2.5">
+          <span className="mr-1 text-xs font-semibold uppercase tracking-wider text-slate-500">More services:</span>
+          {moreServices.map((sv) => (
+            <Link
+              key={sv.slug}
+              to={`/services/${sv.slug}`}
+              className="rounded-full border border-white/10 px-3 py-1 text-xs text-slate-400 hover:border-brand-cyan/50 hover:text-brand-cyan transition-colors"
+            >
+              {sv.title}
+            </Link>
+          ))}
+        </nav>
+
+        {/* Bottom bar - centred so the floating buttons in the corners never cover it */}
         <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row items-center justify-center gap-x-3 gap-y-1 text-center text-sm text-slate-400">
           <p>&copy; {new Date().getFullYear()} Selections Technologies. All rights reserved.</p>
           <span className="hidden md:inline text-slate-600">·</span>

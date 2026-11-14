@@ -5,7 +5,7 @@ import ChatWidget from './ChatWidget'
 export default function FloatingButtons() {
   return (
     <>
-      {/* WhatsApp — bottom left */}
+      {/* WhatsApp - bottom left */}
       <m.a
         href="https://wa.me/447448091908"
         target="_blank"
@@ -25,7 +25,7 @@ export default function FloatingButtons() {
         <FaWhatsapp size={30} className="relative" />
       </m.a>
 
-      {/* Chat assistant — bottom right */}
+      {/* Chat assistant - bottom right */}
       <ChatWidget />
     </>
   )

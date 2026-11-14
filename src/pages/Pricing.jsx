@@ -13,7 +13,7 @@ import {
 } from 'react-icons/hi'
 import { FaWhatsapp } from 'react-icons/fa'
 import SEO from '../components/SEO'
-import PricingPlans, { growthPlans } from '../components/PricingPlans'
+import PricingPlans, { growthPlans, useOffer, money } from '../components/PricingPlans'
 
 const fadeUp = {
   hidden: { opacity: 0, y: 40 },
@@ -80,7 +80,7 @@ const faqs = [
   },
   {
     q: 'Can I upgrade or change my plan later?',
-    a: 'Yes. As your business grows you can move to a higher plan — just get in touch and our team will handle the switch.',
+    a: 'Yes. As your business grows you can move to a higher plan, just get in touch and our team will handle the switch.',
   },
   {
     q: 'Is the advertising budget included?',
@@ -88,7 +88,7 @@ const faqs = [
   },
   {
     q: 'Do you offer custom packages?',
-    a: 'Absolutely. If you need a mix of services that is not covered by these plans — such as a mobile app, custom software or a CRM — we will build a package tailored to your goals.',
+    a: 'Absolutely. If you need a mix of services that is not covered by these plans (such as a mobile app, custom software or a CRM) we will build a package tailored to your goals.',
   },
   {
     q: 'How do I get started?',
@@ -148,12 +148,13 @@ function Cell({ value, col }) {
 
 export default function Pricing() {
   const [openFaq, setOpenFaq] = useState(0)
+  const { active: offerOn } = useOffer()
 
   return (
     <>
       <SEO
         title="Pricing | Website & SEO Packages"
-        description="Transparent monthly packages from Selections Technologies — combining a professional website, SEO, digital marketing and AI chatbot automation. Plans from $249/month."
+        description="Transparent monthly packages from Selections Technologies, combining a professional website, SEO, digital marketing and AI chatbot automation. Plans from $249/month."
         keywords="website and SEO package, digital marketing packages UK, SEO pricing, website design pricing, AI chatbot pricing, affordable marketing plans, Selections Technologies pricing"
         canonical="/pricing"
       />
@@ -173,7 +174,7 @@ export default function Pricing() {
               Simple Plans, <span className="text-gradient">Serious Growth</span>
             </m.h1>
             <m.p variants={fadeUp} className="max-w-2xl mx-auto text-slate-400 text-lg leading-relaxed">
-              One monthly package for your website, SEO, marketing and AI automation — no hidden fees,
+              One monthly package for your website, SEO, marketing and AI automation, no hidden fees,
               no juggling multiple agencies.
             </m.p>
           </m.div>
@@ -233,8 +234,9 @@ export default function Pricing() {
                         </span>
                       )}
                       <p className={`text-lg font-bold ${columns[i].name}`}>{p.name}</p>
+                      {offerOn && <p className="text-sm font-bold text-slate-400 line-through decoration-red-500 decoration-2 mt-1">{money(p.regularPrice)}</p>}
                       <p className="text-3xl font-extrabold text-navy mt-1">
-                        ${p.price}
+                        {money(offerOn ? p.price : p.regularPrice)}
                         <span className="text-sm font-medium text-slate-400">/mo</span>
                       </p>
                     </th>

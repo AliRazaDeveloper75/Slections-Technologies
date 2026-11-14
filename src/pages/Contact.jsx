@@ -155,7 +155,7 @@ export default function Contact() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-5 gap-12">
 
-            {/* Left — Contact Info + Map */}
+            {/* Left - Contact Info + Map */}
             <m.div
               initial="hidden"
               whileInView="visible"
@@ -247,7 +247,7 @@ export default function Contact() {
               </m.div>
             </m.div>
 
-            {/* Right — Form */}
+            {/* Right - Form */}
             <m.div
               initial="hidden"
               whileInView="visible"

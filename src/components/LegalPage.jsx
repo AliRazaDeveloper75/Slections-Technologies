@@ -7,7 +7,7 @@ const slugify = (s) => s.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/
 
 // Shared layout for legal pages: hero, "in short" summary, sticky contents list,
 // numbered sections and links to the other policies.
-// Each section is { title, body: [string | string[]] } — an array inside body renders as a bullet list.
+// Each section is { title, body: [string | string[]] } - an array inside body renders as a bullet list.
 export default function LegalPage({ path, seo, title, intro, summary, sections }) {
   const related = legalPages.filter((p) => p.to !== path)
 

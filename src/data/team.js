@@ -14,7 +14,7 @@ export const team = [
     role: 'CEO & Founder',
     short: 'CEO',
     photo: aliraza,
-    bio: 'Founded Selections Technologies in 2019 and leads the company’s vision — making sure every website, store and app we deliver is built to grow our clients’ businesses.',
+    bio: 'Founded Selections Technologies in 2019 and leads the company’s vision, making sure every website, store and app we deliver is built to grow our clients’ businesses.',
     links: {
       linkedin: 'https://www.linkedin.com/in/aliraza-software-eng/',
       facebook: 'https://www.facebook.com/aliraza.software.eng/',
@@ -26,7 +26,7 @@ export const team = [
     role: 'COO & Head of Sales',
     short: 'COO',
     photo: babar,
-    bio: 'Runs day-to-day operations and leads our sales team — your first point of contact for quotes, proposals and making sure projects run smoothly.',
+    bio: 'Runs day-to-day operations and leads our sales team, your first point of contact for quotes, proposals and making sure projects run smoothly.',
     links: {
       linkedin: 'https://www.linkedin.com/in/babaraliseowordpress/',
       facebook: 'https://www.facebook.com/abid.ali.abid.ali.369447',
@@ -38,7 +38,7 @@ export const team = [
     role: 'Chief Technology Officer (CTO)',
     short: 'CTO',
     photo: ehtisham,
-    bio: 'Leads our technical team and architecture decisions — keeping every project fast, secure and built on the right technology.',
+    bio: 'Leads our technical team and architecture decisions, keeping every project fast, secure and built on the right technology.',
     links: {
       linkedin: 'https://www.linkedin.com/in/ehtisham-iftikhar-4b6b86309/',
       facebook: 'https://www.facebook.com/profile.php?id=61563854257411',

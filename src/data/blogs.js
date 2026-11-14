@@ -1,23 +1,28 @@
+import { latestBlogs } from './blogs-2026.js'
+
 export const blogs = [
+  ...latestBlogs,
   {
     id: 1,
     slug: 'how-to-build-shopify-store-in-pakistan-2025',
-    title: 'How to Build a Shopify Store in Pakistan (2025 Guide)',
-    metaTitle: 'How to Build a Shopify Store in Pakistan 2025 — Complete Guide',
+    title: 'How to Build a Shopify Store in Pakistan (2026 Guide)',
+    metaTitle: 'How to Build a Shopify Store in Pakistan 2026: Complete Guide',
     metaDescription: 'Step-by-step guide to building a Shopify store in Pakistan. Covers account setup, payment gateways (JazzCash, EasyPaisa, COD), shipping, apps, and your first sale.',
-    keywords: 'shopify store pakistan, how to start shopify in pakistan, shopify payment gateway pakistan, shopify COD pakistan, online store pakistan 2025, ecommerce pakistan, shopify setup pakistan',
+    keywords: 'shopify store pakistan, how to start shopify in pakistan, shopify payment gateway pakistan, shopify COD pakistan, online store pakistan 2026, ecommerce pakistan, shopify setup pakistan',
     category: 'E-Commerce',
     categoryColor: 'text-green-600 bg-green-50 border-green-200',
     author: 'Selections Technologies',
     date: '2025-07-10',
+    updated: '2026-11-14',
     readTime: '11 min read',
-    excerpt: 'A complete step-by-step guide to launching your Shopify store in Pakistan — from account creation and theme selection to payment gateways, shipping, and your very first sale.',
+    excerpt: 'A complete step-by-step guide to launching your Shopify store in Pakistan, from account creation and theme selection to payment gateways, shipping, and your very first sale.',
     coverGradient: 'linear-gradient(135deg, #22c55e 0%, #16a34a 100%)',
     icon: 'shopify',
+    services: ['shopify-development', 'ecommerce-solutions', 'meta-google-ads'],
     content: [
       {
         type: 'p',
-        text: "Online shopping in Pakistan has moved from a novelty to a habit. Clothing, cosmetics, home decor, electronics accessories and food products are now bought every day through Instagram pages, WhatsApp and online stores. If you sell products — or want to — a proper online store gives you something a social media page never can: a place you own, where customers can browse your full range, place orders at any hour and come back again without having to message you first.",
+        text: "Online shopping in Pakistan has moved from a novelty to a habit. Clothing, cosmetics, home decor, electronics accessories and food products are now bought every day through Instagram pages, WhatsApp and online stores. If you sell products (or want to) a proper online store gives you something a social media page never can: a place you own, where customers can browse your full range, place orders at any hour and come back again without having to message you first.",
       },
       {
         type: 'p',
@@ -34,11 +39,11 @@ export const blogs = [
       {
         type: 'ul',
         items: [
-          "What exactly are you selling, and who is your ideal customer? A store selling bridal jewellery to women aged 25–35 looks and sounds very different from one selling phone accessories to students.",
+          "What exactly are you selling, and who is your ideal customer? A store selling bridal jewellery to women aged 25-35 looks and sounds very different from one selling phone accessories to students.",
           "Where will your customers be? Selling only in Lahore, across Pakistan, or to overseas Pakistanis in the UK, UAE and Saudi Arabia changes your shipping, payment and pricing setup.",
           "How will you fulfil orders? Will you keep stock at home, use a warehouse, or work with a supplier who ships directly?",
           "What is your margin after product cost, courier charges, payment fees and returns? Many new stores price too low and discover they lose money on every Cash on Delivery order that is refused.",
-          "What makes you different? Better quality, faster delivery, a specific style, local manufacturing or excellent customer service — decide what your store will be known for.",
+          "What makes you different? Better quality, faster delivery, a specific style, local manufacturing or excellent customer service, decide what your store will be known for.",
         ],
       },
       {
@@ -96,7 +101,7 @@ export const blogs = [
       },
       {
         type: 'p',
-        text: "Write titles the way customers search, for example 'Embroidered Lawn 3-Piece Suit — Unstitched' rather than a vague code. In the description, answer the questions people would otherwise ask you on WhatsApp: size, material, care instructions, what is included, delivery time and return policy. Short paragraphs and bullet points are easier to read on a phone than long blocks of text.",
+        text: "Write titles the way customers search, for example 'Embroidered Lawn 3-Piece Suit: Unstitched' rather than a vague code. In the description, answer the questions people would otherwise ask you on WhatsApp: size, material, care instructions, what is included, delivery time and return policy. Short paragraphs and bullet points are easier to read on a phone than long blocks of text.",
       },
       {
         type: 'h3',
@@ -104,7 +109,7 @@ export const blogs = [
       },
       {
         type: 'p',
-        text: "Use variants for sizes and colours instead of creating separate products, and turn on inventory tracking so you never sell stock you do not have. Group products into collections that match how customers shop — by category, occasion, price range or new arrivals — and link those collections from your main menu.",
+        text: "Use variants for sizes and colours instead of creating separate products, and turn on inventory tracking so you never sell stock you do not have. Group products into collections that match how customers shop (by category, occasion, price range or new arrivals) and link those collections from your main menu.",
       },
       {
         type: 'h2',
@@ -118,7 +123,7 @@ export const blogs = [
         type: 'table',
         headers: ["Payment Method", "Best For", "Setup"],
         rows: [
-          ["Cash on Delivery (COD)", "Most Pakistani buyers prefer COD", "Built into Shopify — free to enable"],
+          ["Cash on Delivery (COD)", "Most Pakistani buyers prefer COD", "Built into Shopify: free to enable"],
           ["JazzCash", "Mobile wallet payments", "Available via third-party plugins"],
           ["EasyPaisa", "Mobile wallet payments", "Available via third-party plugins"],
           ["Bank Transfer (HBL, MCB, UBL)", "Larger orders", "Manual payment method in Shopify"],
@@ -162,11 +167,11 @@ export const blogs = [
       {
         type: 'ol',
         items: [
-          "Product reviews — social proof is especially important for new brands. Ask early customers for photo reviews.",
-          "WhatsApp chat button — lets customers ask quick questions without leaving the store.",
-          "COD order confirmation — automates the confirmation step and reduces fake or impulsive orders.",
-          "Courier integration — books shipments and syncs tracking numbers automatically.",
-          "Email and SMS marketing — for abandoned cart reminders, order updates and new arrival announcements.",
+          "Product reviews: social proof is especially important for new brands. Ask early customers for photo reviews.",
+          "WhatsApp chat button: lets customers ask quick questions without leaving the store.",
+          "COD order confirmation: automates the confirmation step and reduces fake or impulsive orders.",
+          "Courier integration: books shipments and syncs tracking numbers automatically.",
+          "Email and SMS marketing: for abandoned cart reminders, order updates and new arrival announcements.",
         ],
       },
       {
@@ -188,12 +193,12 @@ export const blogs = [
       {
         type: 'ul',
         items: [
-          "About Us — who you are, why you started, and what makes your products different.",
-          "Contact — phone number, WhatsApp, email and business hours.",
-          "Shipping Policy — delivery areas, charges and expected delivery times.",
-          "Return and Exchange Policy — how many days, which items qualify and who pays for return delivery.",
-          "Privacy Policy and Terms of Service — how you use customer data and the terms of purchase.",
-          "FAQ — answers to the questions you receive most often on WhatsApp.",
+          "About Us: who you are, why you started, and what makes your products different.",
+          "Contact: phone number, WhatsApp, email and business hours.",
+          "Shipping Policy: delivery areas, charges and expected delivery times.",
+          "Return and Exchange Policy: how many days, which items qualify and who pays for return delivery.",
+          "Privacy Policy and Terms of Service, how you use customer data and the terms of purchase.",
+          "FAQ: answers to the questions you receive most often on WhatsApp.",
         ],
       },
       {
@@ -215,12 +220,12 @@ export const blogs = [
       {
         type: 'ol',
         items: [
-          "Facebook and Instagram ads — start with a modest daily budget, test several products and creatives, and scale what works.",
-          "TikTok — short videos showing products in real use are very effective for discovery, especially for fashion, beauty and gadgets.",
-          "WhatsApp — share new arrivals with existing customers who have opted in, and answer questions quickly.",
-          "Instagram organic content — consistent Reels, behind-the-scenes posts and customer photos build trust over time.",
-          "Google Search and Shopping — capture people already searching for what you sell, and invest in SEO for long-term traffic.",
-          "Influencer collaborations — micro-influencers with engaged local audiences often deliver better results than large accounts.",
+          "Facebook and Instagram ads: start with a modest daily budget, test several products and creatives, and scale what works.",
+          "TikTok: short videos showing products in real use are very effective for discovery, especially for fashion, beauty and gadgets.",
+          "WhatsApp: share new arrivals with existing customers who have opted in, and answer questions quickly.",
+          "Instagram organic content: consistent Reels, behind-the-scenes posts and customer photos build trust over time.",
+          "Google Search and Shopping: capture people already searching for what you sell, and invest in SEO for long-term traffic.",
+          "Influencer collaborations: micro-influencers with engaged local audiences often deliver better results than large accounts.",
         ],
       },
       {
@@ -235,11 +240,11 @@ export const blogs = [
         type: 'table',
         headers: ["Expense", "Cost (Monthly)"],
         rows: [
-          ["Shopify Basic Plan", "approx. PKR 8,000–10,000/month"],
+          ["Shopify Basic Plan", "approx. PKR 8,000-10,000/month"],
           ["Custom Domain (.com)", "approx. PKR 200/month"],
-          ["Premium Theme (one-time)", "PKR 20,000–60,000"],
-          ["Paid Apps (optional)", "PKR 2,000–8,000/month"],
-          ["Facebook Ads (starter)", "PKR 15,000–30,000/month"],
+          ["Premium Theme (one-time)", "PKR 20,000-60,000"],
+          ["Paid Apps (optional)", "PKR 2,000-8,000/month"],
+          ["Facebook Ads (starter)", "PKR 15,000-30,000/month"],
         ],
       },
       {
@@ -253,12 +258,12 @@ export const blogs = [
       {
         type: 'ul',
         items: [
-          "Launching with poor product photos copied from suppliers or competitors — they hurt trust and can create copyright problems.",
+          "Launching with poor product photos copied from suppliers or competitors, they hurt trust and can create copyright problems.",
           "Skipping COD confirmation calls, which leads to high return rates and wasted courier fees.",
           "Installing too many apps, slowing the store and increasing monthly costs.",
           "Ignoring mobile testing, even though most visitors arrive on phones.",
           "Spending the whole marketing budget on one channel before testing what works for your products.",
-          "Not replying to customer messages quickly — slow replies are one of the most common reasons buyers move to another store.",
+          "Not replying to customer messages quickly, slow replies are one of the most common reasons buyers move to another store.",
         ],
       },
       {
@@ -271,7 +276,7 @@ export const blogs = [
       },
       {
         type: 'p',
-        text: "If you would rather focus on your products while experts handle the setup, Selections Technologies builds Shopify stores for Pakistani and international brands — including theme customisation, payment and courier integration, product uploads and launch marketing. Book a free consultation and we will help you plan a store that is ready to sell from day one.",
+        text: "If you would rather focus on your products while experts handle the setup, Selections Technologies offers [Shopify store development](/services/shopify-development) for Pakistani, UK and international brands, including theme customisation, payment and courier integration, product uploads and launch marketing. Already have a store? Our [Meta & Google Ads](/services/meta-google-ads) team can help it sell. [Book a free consultation](/book-demo) and we will help you plan a store that is ready to sell from day one.",
       },
     ],
   },
@@ -279,18 +284,20 @@ export const blogs = [
   {
     id: 2,
     slug: 'wordpress-vs-shopify-which-is-better-for-pakistan',
-    title: 'WordPress vs Shopify — Which is Better for Pakistan?',
-    metaTitle: 'WordPress vs Shopify for Pakistan 2025 — Which Should You Choose?',
-    metaDescription: 'Comparing WordPress and Shopify for Pakistani businesses in 2025. Cost, ease of use, SEO, e-commerce features, and which platform fits your specific needs.',
-    keywords: 'wordpress vs shopify pakistan, wordpress or shopify for pakistan, best website platform pakistan, wordpress woocommerce vs shopify, ecommerce platform pakistan 2025',
+    title: 'WordPress vs Shopify: Which is Better for Pakistan?',
+    metaTitle: 'WordPress vs Shopify for Pakistan 2026: Which Should You Choose?',
+    metaDescription: 'Comparing WordPress and Shopify for Pakistani businesses in 2026. Cost, ease of use, SEO, e-commerce features, and which platform fits your specific needs.',
+    keywords: 'wordpress vs shopify pakistan, wordpress or shopify for pakistan, best website platform pakistan, wordpress woocommerce vs shopify, ecommerce platform pakistan 2026',
     category: 'Web Development',
     categoryColor: 'text-brand-blue bg-blue-50 border-blue-200',
     author: 'Selections Technologies',
     date: '2025-07-08',
+    updated: '2026-11-14',
     readTime: '8 min read',
     excerpt: 'WordPress or Shopify? This detailed comparison helps Pakistani business owners choose the right platform based on budget, goals, technical skill, and the local market.',
     coverGradient: 'linear-gradient(135deg, #2563EB 0%, #7c3aed 100%)',
     icon: 'compare',
+    services: ['wordpress-development', 'shopify-development', 'ecommerce-solutions'],
     content: [
       {
         type: 'p',
@@ -298,7 +305,7 @@ export const blogs = [
       },
       {
         type: 'p',
-        text: "This guide compares the two platforms honestly, with the Pakistani market in mind — local payment methods, hosting, Cash on Delivery, costs in rupees and the realities of running a business here. By the end, you should know which platform suits your business, and why.",
+        text: "This guide compares the two platforms honestly, with the Pakistani market in mind, local payment methods, hosting, Cash on Delivery, costs in rupees and the realities of running a business here. By the end, you should know which platform suits your business, and why.",
       },
       {
         type: 'h2',
@@ -336,12 +343,12 @@ export const blogs = [
         type: 'table',
         headers: ["Cost Factor", "WordPress (WooCommerce)", "Shopify"],
         rows: [
-          ["Setup / Development", "PKR 40,000–150,000 (one-time)", "PKR 60,000–200,000 (one-time)"],
-          ["Monthly Platform Fee", "PKR 0 (open source)", "PKR 8,000–25,000/month"],
-          ["Hosting (Pakistan)", "PKR 1,500–5,000/month", "Included in Shopify plan"],
-          ["Domain (.com)", "PKR 2,000–3,000/year", "PKR 2,000–3,000/year"],
+          ["Setup / Development", "PKR 40,000-150,000 (one-time)", "PKR 60,000-200,000 (one-time)"],
+          ["Monthly Platform Fee", "PKR 0 (open source)", "PKR 8,000-25,000/month"],
+          ["Hosting (Pakistan)", "PKR 1,500-5,000/month", "Included in Shopify plan"],
+          ["Domain (.com)", "PKR 2,000-3,000/year", "PKR 2,000-3,000/year"],
           ["SSL Certificate", "Free (Let's Encrypt)", "Included"],
-          ["Premium Plugins/Apps", "PKR 2,000–10,000/month", "PKR 3,000–15,000/month"],
+          ["Premium Plugins/Apps", "PKR 2,000-10,000/month", "PKR 3,000-15,000/month"],
         ],
       },
       {
@@ -358,7 +365,7 @@ export const blogs = [
       },
       {
         type: 'p',
-        text: "WordPress has a steeper learning curve, mainly because every site is set up differently depending on its theme and plugins. Once it is configured well, day-to-day tasks such as publishing a blog post or updating a page are straightforward, especially with a visual page builder like Elementor or the built-in block editor. The challenge is the occasional technical task — a plugin conflict, an update that breaks a layout, or a slow hosting server — which is where having a reliable developer helps.",
+        text: "WordPress has a steeper learning curve, mainly because every site is set up differently depending on its theme and plugins. Once it is configured well, day-to-day tasks such as publishing a blog post or updating a page are straightforward, especially with a visual page builder like Elementor or the built-in block editor. The challenge is the occasional technical task (a plugin conflict, an update that breaks a layout, or a slow hosting server) which is where having a reliable developer helps.",
       },
       {
         type: 'h2',
@@ -385,7 +392,7 @@ export const blogs = [
       },
       {
         type: 'p',
-        text: "WordPress wins on flexibility. Because you control the code, almost any design or feature can be built — custom calculators, multi-step booking forms, membership areas, multilingual content including Urdu, or integrations with local systems. If your website needs to do something unusual, WordPress is far less likely to say no.",
+        text: "WordPress wins on flexibility. Because you control the code, almost any design or feature can be built, custom calculators, multi-step booking forms, membership areas, multilingual content including Urdu, or integrations with local systems. If your website needs to do something unusual, WordPress is far less likely to say no.",
       },
       {
         type: 'p',
@@ -397,7 +404,7 @@ export const blogs = [
       },
       {
         type: 'p',
-        text: "Both platforms can rank well on Google; the quality of your content and your site's speed matter more than the platform itself. WordPress gives you more control over technical SEO through plugins such as Yoast or Rank Math, including URL structures, schema markup and detailed meta settings. It is also the stronger choice if content marketing — regular blog posts and guides — is a big part of your strategy.",
+        text: "Both platforms can rank well on Google; the quality of your content and your site's speed matter more than the platform itself. WordPress gives you more control over technical SEO through plugins such as Yoast or Rank Math, including URL structures, schema markup and detailed meta settings. It is also the stronger choice if content marketing (regular blog posts and guides) is a big part of your strategy.",
       },
       {
         type: 'p',
@@ -413,7 +420,7 @@ export const blogs = [
       },
       {
         type: 'p',
-        text: "With WordPress, security is your responsibility. That means quality hosting, regular updates to WordPress, themes and plugins, automated backups, a security plugin and never using pirated ('nulled') themes or plugins. None of this is difficult, but it must actually be done — most hacked WordPress sites in Pakistan are the result of outdated plugins or nulled software rather than a weakness in WordPress itself.",
+        text: "With WordPress, security is your responsibility. That means quality hosting, regular updates to WordPress, themes and plugins, automated backups, a security plugin and never using pirated ('nulled') themes or plugins. None of this is difficult, but it must actually be done, most hacked WordPress sites in Pakistan are the result of outdated plugins or nulled software rather than a weakness in WordPress itself.",
       },
       {
         type: 'h2',
@@ -479,15 +486,15 @@ export const blogs = [
       },
       {
         type: 'p',
-        text: "If your business is primarily about selling products and you want a store that is quick to launch and easy to run, Shopify is usually the better choice. If you need a flexible business website, plan to invest in content and SEO, or require custom features, WordPress offers more control at a lower monthly cost. Some businesses use both — a WordPress site for content and services, linked to a Shopify store for products.",
+        text: "If your business is primarily about selling products and you want a store that is quick to launch and easy to run, Shopify is usually the better choice. If you need a flexible business website, plan to invest in content and SEO, or require custom features, WordPress offers more control at a lower monthly cost. Some businesses use both, a WordPress site for content and services, linked to a Shopify store for products.",
       },
       {
         type: 'callout',
-        text: "Still unsure? Tell us what you sell, who your customers are and your budget. We will recommend the platform that fits — even if that means the smaller project.",
+        text: "Still unsure? Tell us what you sell, who your customers are and your budget. We will recommend the platform that fits, even if that means the smaller project.",
       },
       {
         type: 'p',
-        text: "Selections Technologies builds both WordPress websites and Shopify stores for businesses in Pakistan and the UK, so our advice is based on what suits your business rather than which platform we prefer. Book a free consultation and we will help you make the right choice before you spend a rupee on development.",
+        text: "Selections Technologies builds both [WordPress websites](/services/wordpress-development) and [Shopify stores](/services/shopify-development) for businesses in Pakistan and the UK, so our advice is based on what suits your business rather than which platform we prefer. [Book a free consultation](/book-demo) and we will help you make the right choice before you spend a rupee on development.",
       },
     ],
   },
@@ -496,21 +503,23 @@ export const blogs = [
     id: 3,
     slug: 'how-much-does-a-website-cost-in-pakistan',
     title: 'How Much Does a Website Cost in Pakistan? (2025 Pricing Guide)',
-    metaTitle: 'Website Cost in Pakistan 2025 — Complete Pricing Guide | Selections Technologies',
+    metaTitle: 'Website Cost in Pakistan 2025: Complete Pricing Guide | Selections Technologies',
     metaDescription: 'Transparent website pricing guide for Pakistan 2025. Learn costs for basic websites, WordPress, Shopify, e-commerce, mobile apps, and what factors affect the price.',
     keywords: 'website cost pakistan, website price in pakistan, how much website costs pakistan 2025, web development rates pakistan, wordpress website price pakistan, shopify store price pakistan, ecommerce website cost pakistan',
     category: 'Web Development',
     categoryColor: 'text-brand-blue bg-blue-50 border-blue-200',
     author: 'Selections Technologies',
     date: '2025-07-05',
+    updated: '2026-11-14',
     readTime: '9 min read',
-    excerpt: 'A transparent breakdown of website development costs in Pakistan for 2025 — from a basic landing page to a full e-commerce platform, with tips on getting the best value.',
+    excerpt: 'A transparent breakdown of website development costs in Pakistan for 2025, from a basic landing page to a full e-commerce platform, with tips on getting the best value.',
     coverGradient: 'linear-gradient(135deg, #f59e0b 0%, #d97706 100%)',
     icon: 'cost',
+    services: ['web-development', 'wordpress-development', 'ecommerce-solutions'],
     content: [
       {
         type: 'p',
-        text: "\"How much will my website cost?\" is the first question almost every business owner asks, and the honest answer is: it depends. In Pakistan you can find someone willing to build a website for a few thousand rupees, and you can also find projects that cost several million. Both prices can be fair — they are simply buying very different things.",
+        text: "\"How much will my website cost?\" is the first question almost every business owner asks, and the honest answer is: it depends. In Pakistan you can find someone willing to build a website for a few thousand rupees, and you can also find projects that cost several million. Both prices can be fair, they are simply buying very different things.",
       },
       {
         type: 'p',
@@ -544,9 +553,9 @@ export const blogs = [
         type: 'table',
         headers: ["Type", "Price Range (PKR)"],
         rows: [
-          ["Simple landing page (1 page)", "PKR 15,000 – 30,000"],
-          ["Basic business website (3–5 pages)", "PKR 25,000 – 60,000"],
-          ["Professional business website with animations", "PKR 60,000 – 120,000"],
+          ["Simple landing page (1 page)", "PKR 15,000 to 30,000"],
+          ["Basic business website (3-5 pages)", "PKR 25,000 to 60,000"],
+          ["Professional business website with animations", "PKR 60,000 to 120,000"],
         ],
       },
       {
@@ -561,10 +570,10 @@ export const blogs = [
         type: 'table',
         headers: ["Type", "Price Range (PKR)"],
         rows: [
-          ["WordPress with free theme", "PKR 30,000 – 60,000"],
-          ["WordPress with premium theme", "PKR 60,000 – 120,000"],
-          ["Custom WordPress design", "PKR 120,000 – 300,000"],
-          ["WordPress with advanced features", "PKR 200,000 – 500,000+"],
+          ["WordPress with free theme", "PKR 30,000 to 60,000"],
+          ["WordPress with premium theme", "PKR 60,000 to 120,000"],
+          ["Custom WordPress design", "PKR 120,000 to 300,000"],
+          ["WordPress with advanced features", "PKR 200,000 to 500,000+"],
         ],
       },
       {
@@ -579,10 +588,10 @@ export const blogs = [
         type: 'table',
         headers: ["Type", "Price Range (PKR)"],
         rows: [
-          ["Shopify basic store setup", "PKR 40,000 – 80,000"],
-          ["WooCommerce store (up to 100 products)", "PKR 60,000 – 150,000"],
-          ["Full e-commerce with custom features", "PKR 150,000 – 400,000"],
-          ["Large marketplace / multi-vendor", "PKR 400,000 – 1,000,000+"],
+          ["Shopify basic store setup", "PKR 40,000 to 80,000"],
+          ["WooCommerce store (up to 100 products)", "PKR 60,000 to 150,000"],
+          ["Full e-commerce with custom features", "PKR 150,000 to 400,000"],
+          ["Large marketplace / multi-vendor", "PKR 400,000 to 1,000,000+"],
         ],
       },
       {
@@ -591,15 +600,15 @@ export const blogs = [
       },
       {
         type: 'p',
-        text: "Custom web applications — customer portals, CRMs, booking systems, inventory tools, learning platforms or SaaS products — are built around your exact workflow. They require planning, database design, user roles, security and ongoing maintenance, which is why they sit at the top of the price range.",
+        text: "Custom web applications (customer portals, CRMs, booking systems, inventory tools, learning platforms or SaaS products) are built around your exact workflow. They require planning, database design, user roles, security and ongoing maintenance, which is why they sit at the top of the price range.",
       },
       {
         type: 'table',
         headers: ["Type", "Price Range (PKR)"],
         rows: [
-          ["Simple custom web app", "PKR 150,000 – 300,000"],
-          ["Medium complexity (CRM, ERP)", "PKR 300,000 – 800,000"],
-          ["Complex platform / SaaS", "PKR 800,000 – 3,000,000+"],
+          ["Simple custom web app", "PKR 150,000 to 300,000"],
+          ["Medium complexity (CRM, ERP)", "PKR 300,000 to 800,000"],
+          ["Complex platform / SaaS", "PKR 800,000 to 3,000,000+"],
         ],
       },
       {
@@ -614,9 +623,9 @@ export const blogs = [
         type: 'table',
         headers: ["Type", "Price Range (PKR)"],
         rows: [
-          ["Simple mobile app (Android or iOS)", "PKR 200,000 – 400,000"],
-          ["Cross-platform app (Android + iOS)", "PKR 300,000 – 600,000"],
-          ["Complex app with backend / API", "PKR 500,000 – 2,000,000+"],
+          ["Simple mobile app (Android or iOS)", "PKR 200,000 to 400,000"],
+          ["Cross-platform app (Android + iOS)", "PKR 300,000 to 600,000"],
+          ["Complex app with backend / API", "PKR 500,000 to 2,000,000+"],
         ],
       },
       {
@@ -626,14 +635,14 @@ export const blogs = [
       {
         type: 'ul',
         items: [
-          "Number of pages and how different they are from each other — ten pages built from one template cost less than ten unique layouts.",
+          "Number of pages and how different they are from each other, ten pages built from one template cost less than ten unique layouts.",
           "Custom design versus a ready-made theme.",
           "Content: whether you provide text and images, or need copywriting, photography or stock images.",
           "Features such as booking systems, calculators, multilingual content (for example English and Urdu), member areas or customer dashboards.",
           "Integrations with payment gateways, couriers, CRMs, accounting software or WhatsApp.",
           "Number of products and variants to upload for an online store.",
           "SEO setup, speed optimisation and analytics configuration.",
-          "Timeline — urgent projects often need extra resources.",
+          "Timeline: urgent projects often need extra resources.",
           "The experience and process of the team building it.",
         ],
       },
@@ -648,12 +657,12 @@ export const blogs = [
       {
         type: 'ul',
         items: [
-          "Domain renewal — usually yearly.",
-          "Hosting — monthly or yearly, depending on the provider and the traffic your site receives. Online stores and busy sites need better hosting.",
-          "Platform subscription — for Shopify or other hosted platforms, billed monthly in US dollars.",
-          "Premium plugin or app licences — many renew yearly.",
-          "Maintenance — updates, backups, security monitoring and small changes.",
-          "Marketing — a website still needs visitors through SEO, ads or social media.",
+          "Domain renewal: usually yearly.",
+          "Hosting: monthly or yearly, depending on the provider and the traffic your site receives. Online stores and busy sites need better hosting.",
+          "Platform subscription: for Shopify or other hosted platforms, billed monthly in US dollars.",
+          "Premium plugin or app licences, many renew yearly.",
+          "Maintenance: updates, backups, security monitoring and small changes.",
+          "Marketing: a website still needs visitors through SEO, ads or social media.",
         ],
       },
       {
@@ -667,7 +676,7 @@ export const blogs = [
       {
         type: 'ul',
         items: [
-          "Domain and hosting for the first year — and whether they are registered in your name.",
+          "Domain and hosting for the first year, and whether they are registered in your name.",
           "Licensed themes and plugins rather than pirated copies.",
           "Number of design revisions included.",
           "Content uploading, including products and images.",
@@ -687,11 +696,11 @@ export const blogs = [
       },
       {
         type: 'p',
-        text: "Very low-cost websites are tempting, especially for new businesses. The problem is what usually comes with them: pirated themes that open security holes, slow loading that drives visitors away, poor mobile layouts, no SEO foundation and no support when something breaks. Many businesses end up paying twice — once for the cheap site, and again to rebuild it properly a year later, after losing customers in the meantime.",
+        text: "Very low-cost websites are tempting, especially for new businesses. The problem is what usually comes with them: pirated themes that open security holes, slow loading that drives visitors away, poor mobile layouts, no SEO foundation and no support when something breaks. Many businesses end up paying twice, once for the cheap site, and again to rebuild it properly a year later, after losing customers in the meantime.",
       },
       {
         type: 'p',
-        text: "That does not mean you need the most expensive option. It means paying for the things that directly affect results — speed, mobile design, clear messaging, trust signals, security and SEO — and avoiding paying for features you do not need yet.",
+        text: "That does not mean you need the most expensive option. It means paying for the things that directly affect results (speed, mobile design, clear messaging, trust signals, security and SEO) and avoiding paying for features you do not need yet.",
       },
       {
         type: 'h2',
@@ -722,7 +731,7 @@ export const blogs = [
       },
       {
         type: 'p',
-        text: "A professional five-page website — home, services, about, portfolio and contact — with a WhatsApp button, contact form and basic SEO is usually enough to build credibility and capture enquiries. This normally falls within the basic business website range, with room to add a blog later.",
+        text: "A professional five-page website (home, services, about, portfolio and contact) with a WhatsApp button, contact form and basic SEO is usually enough to build credibility and capture enquiries. This normally falls within the basic business website range, with room to add a blog later.",
       },
       {
         type: 'h3',
@@ -786,7 +795,7 @@ export const blogs = [
       },
       {
         type: 'p',
-        text: "Whether you need a simple business website, a WordPress site you can manage yourself, an online store or a custom web application, book a free consultation. We will understand your goals, recommend the right approach for your budget and give you a transparent quote — no pressure, no hidden costs.",
+        text: "Whether you need a simple [business website](/services/web-development), a [WordPress site](/services/wordpress-development) you can manage yourself, an [online store](/services/ecommerce-solutions) or a [custom web application](/services/custom-software-development), [book a free consultation](/book-demo). You can also compare our [pricing plans](/pricing). We will understand your goals, recommend the right approach for your budget and give you a transparent quote, no pressure, no hidden costs.",
       },
     ],
   },
@@ -797,19 +806,21 @@ export const blogs = [
     title: 'Best Digital Marketing Strategies for Pakistani Businesses (2025)',
     metaTitle: 'Best Digital Marketing Strategies for Pakistani Businesses 2025',
     metaDescription: 'Proven digital marketing strategies for Pakistan in 2025. Facebook Ads, Google Ads, SEO, WhatsApp marketing, and content strategies tailored for the Pakistani market.',
-    keywords: 'digital marketing pakistan, facebook ads pakistan, google ads pakistan, seo pakistan, whatsapp marketing pakistan, social media marketing pakistan, online marketing strategies pakistan 2025',
+    keywords: 'digital marketing for startups in pakistan, how to choose digital marketing company pakistan, marketing in pakistan, marketing growth okr, digital marketing pakistan, facebook ads pakistan, google ads pakistan, seo pakistan, whatsapp marketing pakistan, social media marketing pakistan, online marketing strategies pakistan 2025',
     category: 'Digital Marketing',
     categoryColor: 'text-orange-600 bg-orange-50 border-orange-200',
     author: 'Selections Technologies',
     date: '2025-07-03',
+    updated: '2026-11-14',
     readTime: '8 min read',
-    excerpt: 'Practical digital marketing strategies tailored for Pakistani businesses in 2025 — covering Facebook Ads, Google Ads, SEO, WhatsApp marketing, and how to allocate your budget wisely.',
+    excerpt: 'Practical digital marketing strategies tailored for Pakistani businesses in 2025, covering Facebook Ads, Google Ads, SEO, WhatsApp marketing, and how to allocate your budget wisely.',
     coverGradient: 'linear-gradient(135deg, #f97316 0%, #ea580c 100%)',
     icon: 'marketing',
+    services: ['digital-marketing', 'meta-google-ads', 'seo'],
     content: [
       {
         type: 'p',
-        text: "Pakistani customers now discover brands on Instagram, compare prices on Google, ask questions on WhatsApp and make buying decisions after watching a TikTok video. For businesses, this creates a huge opportunity — but also a lot of noise. With limited budgets, the challenge is not doing everything; it is choosing the right channels and doing them well.",
+        text: "Pakistani customers now discover brands on Instagram, compare prices on Google, ask questions on WhatsApp and make buying decisions after watching a TikTok video. For businesses, this creates a huge opportunity, but also a lot of noise. With limited budgets, the challenge is not doing everything; it is choosing the right channels and doing them well.",
       },
       {
         type: 'p',
@@ -850,7 +861,7 @@ export const blogs = [
         items: [
           "Short videos and Reels showing the product in real use, rather than only polished studio images.",
           "Clear offers: what it is, the price or starting price, delivery time and how to order.",
-          "Messaging ads that open WhatsApp or Messenger — many Pakistani buyers prefer to ask a question before ordering.",
+          "Messaging ads that open WhatsApp or Messenger, many Pakistani buyers prefer to ask a question before ordering.",
           "Retargeting people who visited your website, watched your videos or engaged with your page.",
           "Testing several creatives at a modest budget, then moving spend to the ones that bring orders.",
         ],
@@ -872,7 +883,7 @@ export const blogs = [
         items: [
           "Use WhatsApp Business features: catalogue, labels for leads and customers, greeting messages and quick replies.",
           "Reply quickly during business hours and set an away message outside them.",
-          "Only send broadcasts to customers who have agreed to receive them, and keep messages relevant — new arrivals, restocks or genuine offers.",
+          "Only send broadcasts to customers who have agreed to receive them, and keep messages relevant, new arrivals, restocks or genuine offers.",
           "For higher volumes, the WhatsApp Business API allows automated replies, order updates and chatbot support.",
           "Track which conversations turn into orders so you know which campaigns bring serious buyers.",
         ],
@@ -901,7 +912,7 @@ export const blogs = [
       },
       {
         type: 'h2',
-        text: "4. SEO — The Long-Term Investment",
+        text: "4. SEO: The Long-Term Investment",
       },
       {
         type: 'p',
@@ -966,7 +977,7 @@ export const blogs = [
         items: [
           "Collect emails through your website, checkout and lead forms, with clear consent.",
           "Send abandoned cart reminders, order confirmations and post-purchase follow-ups automatically.",
-          "Share useful content — guides, case studies, industry updates — rather than only promotions.",
+          "Share useful content (guides, case studies, industry updates) rather than only promotions.",
           "Segment your list so customers receive messages relevant to them.",
         ],
       },
@@ -990,14 +1001,14 @@ export const blogs = [
         type: 'table',
         headers: ["Business Size", "Monthly Budget (PKR)", "Channels to Prioritise"],
         rows: [
-          ["Small business / startup", "PKR 15,000 – 40,000", "Facebook Ads + WhatsApp"],
-          ["Growing business", "PKR 40,000 – 100,000", "Facebook + Google + SEO"],
-          ["Established business", "PKR 100,000 – 300,000", "All channels + YouTube"],
+          ["Small business / startup", "PKR 15,000 to 40,000", "Facebook Ads + WhatsApp"],
+          ["Growing business", "PKR 40,000 to 100,000", "Facebook + Google + SEO"],
+          ["Established business", "PKR 100,000 to 300,000", "All channels + YouTube"],
         ],
       },
       {
         type: 'p',
-        text: "Keep part of your budget — around 10–20% — for testing new audiences, creatives or channels. Some of your best results will come from experiments.",
+        text: "Keep part of your budget (around 10-20%) for testing new audiences, creatives or channels. Some of your best results will come from experiments.",
       },
       {
         type: 'h2',
@@ -1011,11 +1022,11 @@ export const blogs = [
         type: 'ul',
         items: [
           "Cost per lead or cost per enquiry.",
-          "Conversion rate — how many visitors or enquiries become customers.",
-          "Cost per acquisition — how much it costs to win one customer.",
-          "Return on ad spend — revenue generated for every rupee spent on ads.",
-          "Customer lifetime value — how much a customer spends with you over time.",
-          "Repeat purchase rate — how many customers come back.",
+          "Conversion rate: how many visitors or enquiries become customers.",
+          "Cost per acquisition: how much it costs to win one customer.",
+          "Return on ad spend: revenue generated for every rupee spent on ads.",
+          "Customer lifetime value: how much a customer spends with you over time.",
+          "Repeat purchase rate: how many customers come back.",
         ],
       },
       {
@@ -1033,15 +1044,15 @@ export const blogs = [
       {
         type: 'ol',
         items: [
-          "Month 1 — Foundations: fix your website speed and mobile layout, set up tracking, complete your Google Business Profile, organise WhatsApp Business and collect your first reviews.",
-          "Month 2 — Test: run small Facebook, Instagram or Google campaigns with two or three offers and several creatives each. Publish two helpful articles or videos per week.",
-          "Month 3 — Scale and refine: move budget to the campaigns with the lowest cost per customer, retarget engaged visitors, and turn your best-performing content into ads.",
+          "Month 1: Foundations: fix your website speed and mobile layout, set up tracking, complete your Google Business Profile, organise WhatsApp Business and collect your first reviews.",
+          "Month 2: Test: run small Facebook, Instagram or Google campaigns with two or three offers and several creatives each. Publish two helpful articles or videos per week.",
+          "Month 3: Scale and refine: move budget to the campaigns with the lowest cost per customer, retarget engaged visitors, and turn your best-performing content into ads.",
           "Every week: review results, reply to every enquiry quickly and write down what you learned.",
         ],
       },
       {
         type: 'p',
-        text: "By the end of the 90 days, you should know which channel brings customers at a profitable cost — and that knowledge is worth more than any single campaign.",
+        text: "By the end of the 90 days, you should know which channel brings customers at a profitable cost, and that knowledge is worth more than any single campaign.",
       },
       {
         type: 'h2',
@@ -1059,6 +1070,51 @@ export const blogs = [
         ],
       },
       {
+        type: "h2",
+        text: "Digital Marketing for Startups in Pakistan",
+      },
+      {
+        type: "p",
+        text: "Startups rarely have the budget to be everywhere at once, and they do not need to be. The fastest path to early customers is usually one paid channel plus one owned channel: for example, Facebook and Instagram ads that send people to WhatsApp, combined with a simple website and Google Business Profile that build trust when people search for your name.",
+      },
+      {
+        type: "ul",
+        items: ["Validate demand first: run a small ad test before investing in a full brand campaign.", "Pick one or two channels where your first customers already spend time, and do them properly.", "Track every enquiry back to its source so you know your real cost per customer.", "Collect reviews and testimonials from your very first buyers, social proof matters more than polish.", "Reinvest in the channel that produces profitable customers, then add a second one."],
+      },
+      {
+        type: "h3",
+        text: "Turning Marketing Growth Into OKRs",
+      },
+      {
+        type: "p",
+        text: "Objectives and Key Results (OKRs) keep a small team focused. Write one objective that describes the outcome you want, then two to four key results that are measurable and time-bound. Every campaign you run should move at least one key result.",
+      },
+      {
+        type: "table",
+        headers: ["Part", "Example"],
+        rows: [["Objective", "Grow inbound sales enquiries this quarter"], ["Key result 1", "Increase qualified leads from 20 to 50 per month"], ["Key result 2", "Reduce cost per lead by 25%"], ["Key result 3", "Improve landing page conversion rate from 2% to 4%"]],
+      },
+      {
+        type: "callout",
+        text: "Avoid vanity key results such as follower counts or impressions on their own. Tie each key result to leads, sales or revenue so the whole team knows what success looks like.",
+      },
+      {
+        type: "h2",
+        text: "How to Choose a Digital Marketing Company in Pakistan",
+      },
+      {
+        type: "p",
+        text: "Many agencies promise fast results, so judge them on evidence rather than claims. A good partner will ask about your margins, customers and sales process before talking about posts or ads, and will agree on how results are measured from the start.",
+      },
+      {
+        type: "ol",
+        items: ["Ask for case studies with real numbers, leads, cost per lead and sales, not just likes.", "Confirm that ad accounts, pages and pixels are created in your name and stay yours.", "Check that the ad budget is separate from the management fee and fully visible to you.", "Ask how often you will get reports and what they will include.", "Avoid anyone guaranteeing first position on Google or a fixed number of sales.", "Start with a short trial period or a clearly defined first project before a long contract."],
+      },
+      {
+        type: "p",
+        text: "The same checklist applies when choosing a [web development agency](/blog/how-to-choose-web-development-agency-in-pakistan): transparency on ownership, scope and reporting is the clearest sign of a trustworthy partner.",
+      },
+      {
         type: 'h2',
         text: "Putting It All Together",
       },
@@ -1068,7 +1124,7 @@ export const blogs = [
       },
       {
         type: 'p',
-        text: "If you would like a marketing plan built around your goals and budget, Selections Technologies offers digital marketing, SEO and Meta & Google Ads management focused on leads and revenue. Book a free consultation and we will review your current presence and recommend the channels most likely to grow your business.",
+        text: "If you would like a marketing plan built around your goals and budget, Selections Technologies offers [digital marketing](/services/digital-marketing), [SEO](/services/seo) and [Meta & Google Ads management](/services/meta-google-ads) focused on leads and revenue. [Book a free consultation](/book-demo) and we will review your current presence and recommend the channels most likely to grow your business.",
       },
     ],
   },
@@ -1077,25 +1133,27 @@ export const blogs = [
     id: 5,
     slug: 'how-to-rank-website-on-google-in-pakistan',
     title: 'How to Rank Your Website on Google in Pakistan (Complete SEO Guide)',
-    metaTitle: 'How to Rank on Google in Pakistan 2025 — Complete SEO Guide',
-    metaDescription: 'Learn how to rank your website on Google in Pakistan with proven SEO strategies — keyword research, on-page SEO, local SEO, backlinks, and technical optimisation for 2025.',
-    keywords: 'how to rank on google pakistan, seo pakistan 2025, local seo pakistan, google ranking pakistan, website seo tips pakistan, keyword research pakistan, on page seo pakistan, backlinks pakistan',
+    metaTitle: 'How to Rank on Google in Pakistan 2026: Complete SEO Guide',
+    metaDescription: 'Learn how to rank your website on Google in Pakistan with proven SEO strategies: keyword research, on-page SEO, local SEO, backlinks, and technical optimisation for 2026.',
+    keywords: 'how to rank on google pakistan, seo pakistan 2026, local seo pakistan, google ranking pakistan, website seo tips pakistan, keyword research pakistan, on page seo pakistan, backlinks pakistan',
     category: 'SEO',
     categoryColor: 'text-emerald-600 bg-emerald-50 border-emerald-200',
     author: 'Selections Technologies',
     date: '2025-07-01',
+    updated: '2026-11-14',
     readTime: '8 min read',
     excerpt: 'A practical, no-fluff SEO guide for Pakistani businesses. Covers keyword research, on-page SEO, technical optimisation, local SEO, and link building strategies that work in the Pakistani market.',
     coverGradient: 'linear-gradient(135deg, #10b981 0%, #059669 100%)',
     icon: 'seo',
+    services: ['seo', 'web-development', 'digital-marketing'],
     content: [
       {
         type: 'p',
-        text: "When someone in Pakistan needs a product or service, the search usually starts on Google. 'Best dentist in Islamabad', 'solar installation Lahore price', 'web development company' — the businesses that appear on the first page of results get the calls, visits and sales. The ones on page three are effectively invisible.",
+        text: "When someone in Pakistan needs a product or service, the search usually starts on Google. 'Best dentist in Islamabad', 'solar installation Lahore price', 'web development company', the businesses that appear on the first page of results get the calls, visits and sales. The ones on page three are effectively invisible.",
       },
       {
         type: 'p',
-        text: "Search engine optimisation (SEO) is the process of making your website the best answer to those searches, so Google is confident showing it to people. This guide explains, step by step, how SEO works and what Pakistani businesses can do to improve their rankings — without shortcuts that risk penalties.",
+        text: "Search engine optimisation (SEO) is the process of making your website the best answer to those searches, so Google is confident showing it to people. This guide explains, step by step, how SEO works and what Pakistani businesses can do to improve their rankings, without shortcuts that risk penalties.",
       },
       {
         type: 'h2',
@@ -1108,11 +1166,11 @@ export const blogs = [
       {
         type: 'ul',
         items: [
-          "Relevance — does the page clearly answer what the person searched for?",
-          "Quality — is the content accurate, original, detailed and written for people rather than for search engines?",
-          "Authority and trust — do other reputable websites mention or link to you? Do real customers review you?",
-          "Experience — does the page load quickly, work well on mobile and feel safe to use?",
-          "Location — for local searches, how close is the business to the searcher, and how complete is its Google Business Profile?",
+          "Relevance: does the page clearly answer what the person searched for?",
+          "Quality: is the content accurate, original, detailed and written for people rather than for search engines?",
+          "Authority and trust: do other reputable websites mention or link to you? Do real customers review you?",
+          "Experience: does the page load quickly, work well on mobile and feel safe to use?",
+          "Location: for local searches, how close is the business to the searcher, and how complete is its Google Business Profile?",
         ],
       },
       {
@@ -1130,7 +1188,7 @@ export const blogs = [
       {
         type: 'ul',
         items: [
-          "Start with the questions customers ask you on calls and WhatsApp — they are often exactly what people search.",
+          "Start with the questions customers ask you on calls and WhatsApp, they are often exactly what people search.",
           "Include city names for local services: 'interior designer Karachi' is far more valuable to a Karachi business than 'interior designer'.",
           "Consider Roman Urdu and mixed-language searches where they are common in your industry.",
           "Look at Google's autocomplete suggestions and the 'People also ask' and 'Related searches' sections.",
@@ -1144,7 +1202,7 @@ export const blogs = [
       },
       {
         type: 'h2',
-        text: "Step 3: On-Page SEO — Optimise Each Page",
+        text: "Step 3: On-Page SEO, Optimise Each Page",
       },
       {
         type: 'p',
@@ -1154,10 +1212,10 @@ export const blogs = [
         type: 'ul',
         items: [
           "Title tag: include the main keyword near the start, keep it under about 60 characters and make it compelling to click.",
-          "Meta description: summarise the page in around 150–160 characters and give people a reason to visit. It does not directly affect rankings but strongly affects clicks.",
+          "Meta description: summarise the page in around 150-160 characters and give people a reason to visit. It does not directly affect rankings but strongly affects clicks.",
           "One clear H1 heading per page, with subheadings (H2, H3) that organise the content logically.",
           "Clean, readable URLs such as /services/web-development rather than long strings of numbers.",
-          "Helpful, original content that fully answers the search — use the keyword naturally, never stuffed.",
+          "Helpful, original content that fully answers the search, use the keyword naturally, never stuffed.",
           "Descriptive image file names and alt text, and compressed images.",
           "Internal links connecting related pages so visitors and Google can find your important content.",
         ],
@@ -1203,11 +1261,11 @@ export const blogs = [
       },
       {
         type: 'h2',
-        text: "Step 6: Local SEO — Rank for 'Near Me' Searches",
+        text: "Step 6: Local SEO, Rank for 'Near Me' Searches",
       },
       {
         type: 'p',
-        text: "For businesses that serve customers in a specific city or area — clinics, restaurants, schools, repair services, showrooms and agencies — local SEO is often the fastest route to more enquiries.",
+        text: "For businesses that serve customers in a specific city or area (clinics, restaurants, schools, repair services, showrooms and agencies) local SEO is often the fastest route to more enquiries.",
       },
       {
         type: 'ol',
@@ -1223,7 +1281,7 @@ export const blogs = [
       },
       {
         type: 'h2',
-        text: "Step 7: Content Marketing — Write for Humans, Rank on Google",
+        text: "Step 7: Content Marketing, Write for Humans, Rank on Google",
       },
       {
         type: 'p',
@@ -1233,7 +1291,7 @@ export const blogs = [
         type: 'ul',
         items: [
           "Write about real customer questions, not just topics you think are interesting.",
-          "Be specific and practical — examples, steps, costs and comparisons help readers most.",
+          "Be specific and practical: examples, steps, costs and comparisons help readers most.",
           "Show experience: share what you have learned from real projects.",
           "Update older articles when information changes rather than letting them go stale.",
           "Never copy content from other websites; duplicate content does not rank and can damage your reputation.",
@@ -1241,7 +1299,7 @@ export const blogs = [
       },
       {
         type: 'h2',
-        text: "Step 8: Link Building — Earning Authority",
+        text: "Step 8: Link Building, Earning Authority",
       },
       {
         type: 'p',
@@ -1267,7 +1325,7 @@ export const blogs = [
       },
       {
         type: 'p',
-        text: "Google primarily evaluates the mobile version of your website, and most of your visitors are likely on phones anyway. Every page should be easy to read without zooming, buttons should be large enough to tap, forms should be short, and important information — phone number, WhatsApp, prices, location — should be easy to find on a small screen.",
+        text: "Google primarily evaluates the mobile version of your website, and most of your visitors are likely on phones anyway. Every page should be easy to read without zooming, buttons should be large enough to tap, forms should be short, and important information (phone number, WhatsApp, prices, location) should be easy to find on a small screen.",
       },
       {
         type: 'h2',
@@ -1294,7 +1352,7 @@ export const blogs = [
         type: 'ul',
         items: [
           "Write unique product descriptions instead of copying manufacturer or competitor text.",
-          "Optimise collection and category pages — they often rank better than individual products for broad searches.",
+          "Optimise collection and category pages, they often rank better than individual products for broad searches.",
           "Use descriptive product names that match how customers search, including key attributes such as size, material or model.",
           "Add product schema so Google can show prices, availability and ratings in results.",
           "Handle out-of-stock products sensibly: keep popular pages live with alternatives instead of deleting them.",
@@ -1307,7 +1365,7 @@ export const blogs = [
       },
       {
         type: 'p',
-        text: "For a new website, meaningful results typically take several months; competitive industries can take longer. Established sites with some authority often see improvements sooner after fixing technical issues and improving content. The timeline depends on your competition, your website's history and how consistently the work is done. The good news is that SEO results tend to compound — rankings earned with quality work keep delivering visitors long after the work is done.",
+        text: "For a new website, meaningful results typically take several months; competitive industries can take longer. Established sites with some authority often see improvements sooner after fixing technical issues and improving content. The timeline depends on your competition, your website's history and how consistently the work is done. The good news is that SEO results tend to compound, rankings earned with quality work keep delivering visitors long after the work is done.",
       },
       {
         type: 'h2',
@@ -1331,7 +1389,7 @@ export const blogs = [
       },
       {
         type: 'p',
-        text: "SEO rewards businesses that are consistent and genuinely helpful. If you would like experts to handle the technical work, keyword research, content and local SEO while you focus on running your business, Selections Technologies offers SEO services for businesses in Pakistan and the UK. Book a free consultation and we will review your website and show you the opportunities that can bring you more customers from Google.",
+        text: "SEO rewards businesses that are consistent and genuinely helpful. If you would like experts to handle the technical work, keyword research, content and local SEO while you focus on running your business, Selections Technologies offers [SEO services](/services/seo) for businesses in Pakistan and the UK, and builds [fast, SEO-ready websites](/services/web-development). [Book a free consultation](/book-demo) and we will review your website and show you the opportunities that can bring you more customers from Google.",
       },
     ],
   },
@@ -1340,21 +1398,23 @@ export const blogs = [
     id: 6,
     slug: 'mobile-app-development-pakistan-native-vs-cross-platform',
     title: 'Mobile App Development in Pakistan: Native vs Cross-Platform (2025 Guide)',
-    metaTitle: 'Native vs Cross-Platform App Development in Pakistan 2025 — Full Guide',
+    metaTitle: 'Native vs Cross-Platform App Development in Pakistan 2025: Full Guide',
     metaDescription: 'Choosing between native and cross-platform app development in Pakistan? Compare cost, performance, and timelines for Android, iOS, Flutter, and React Native in 2025.',
     keywords: 'mobile app development pakistan, native vs cross platform app, flutter development pakistan, react native pakistan, android app development pakistan, ios app development pakistan, app development cost pakistan 2025',
     category: 'Mobile Apps',
     categoryColor: 'text-purple-600 bg-purple-50 border-purple-200',
     author: 'Selections Technologies',
     date: '2025-06-28',
+    updated: '2026-11-14',
     readTime: '9 min read',
-    excerpt: 'Native or cross-platform? A practical breakdown of both approaches for Pakistani businesses — covering cost, speed, performance, and which option fits your budget and timeline in 2025.',
+    excerpt: 'Native or cross-platform? A practical breakdown of both approaches for Pakistani businesses, covering cost, speed, performance, and which option fits your budget and timeline in 2025.',
     coverGradient: 'linear-gradient(135deg, #8b5cf6 0%, #6d28d9 100%)',
     icon: 'mobile',
+    services: ['mobile-app-development', 'custom-software-development', 'graphic-design'],
     content: [
       {
         type: 'p',
-        text: "A mobile app can put your business directly on your customers' home screens — ready for repeat orders, bookings, payments and notifications. But before a single screen is designed, there is a decision that affects your budget, launch date and long-term maintenance: should your app be built natively for each platform, or with a cross-platform framework that targets Android and iOS from one codebase?",
+        text: "A mobile app can put your business directly on your customers' home screens: ready for repeat orders, bookings, payments and notifications. But before a single screen is designed, there is a decision that affects your budget, launch date and long-term maintenance: should your app be built natively for each platform, or with a cross-platform framework that targets Android and iOS from one codebase?",
       },
       {
         type: 'p',
@@ -1366,7 +1426,7 @@ export const blogs = [
       },
       {
         type: 'p',
-        text: "Not every business needs a mobile app on day one. Apps make the most sense when customers interact with you frequently — ordering food or groceries, booking appointments, tracking deliveries, managing an account, learning, or using a service daily. If customers visit you only occasionally, a fast mobile-friendly website or a progressive web app may deliver most of the benefit at a lower cost. Be clear about what the app will do better than your website before you invest.",
+        text: "Not every business needs a mobile app on day one. Apps make the most sense when customers interact with you frequently, ordering food or groceries, booking appointments, tracking deliveries, managing an account, learning, or using a service daily. If customers visit you only occasionally, a fast mobile-friendly website or a progressive web app may deliver most of the benefit at a lower cost. Be clear about what the app will do better than your website before you invest.",
       },
       {
         type: 'h2',
@@ -1374,7 +1434,7 @@ export const blogs = [
       },
       {
         type: 'p',
-        text: "Native apps are built separately for each platform using its own official tools and languages — typically Kotlin for Android and Swift for iOS. Because each app is written specifically for its platform, it has direct access to every device feature and follows that platform's design conventions closely.",
+        text: "Native apps are built separately for each platform using its own official tools and languages, typically Kotlin for Android and Swift for iOS. Because each app is written specifically for its platform, it has direct access to every device feature and follows that platform's design conventions closely.",
       },
       {
         type: 'ul',
@@ -1411,10 +1471,10 @@ export const blogs = [
         type: 'table',
         headers: ["Factor", "Native (Android + iOS separately)", "Cross-Platform (Flutter / React Native)"],
         rows: [
-          ["Development Cost", "Higher — two separate codebases", "Lower — one shared codebase"],
-          ["Time to Launch", "3–6 months for both platforms", "2–4 months for both platforms"],
+          ["Development Cost", "Higher: two separate codebases", "Lower: one shared codebase"],
+          ["Time to Launch", "3-6 months for both platforms", "2-4 months for both platforms"],
           ["Performance", "Best possible, especially for games/heavy graphics", "Very good for most business apps"],
-          ["Maintenance", "Two codebases to update and test", "One codebase — easier to maintain"],
+          ["Maintenance", "Two codebases to update and test", "One codebase: easier to maintain"],
           ["Access to New OS Features", "Immediate", "Usually available within weeks"],
           ["Best For", "Complex apps, games, banking apps", "Startups, MVPs, e-commerce, booking apps"],
         ],
@@ -1456,7 +1516,7 @@ export const blogs = [
       },
       {
         type: 'p',
-        text: "Android phones make up the large majority of smartphones in Pakistan, so some businesses launch on Android first to control costs. With cross-platform development, however, adding iOS is usually a relatively small extra step — and if you serve overseas Pakistanis, corporate clients or premium customers, an iOS version is often worth having from the start.",
+        text: "Android phones make up the large majority of smartphones in Pakistan, so some businesses launch on Android first to control costs. With cross-platform development, however, adding iOS is usually a relatively small extra step, and if you serve overseas Pakistanis, corporate clients or premium customers, an iOS version is often worth having from the start.",
       },
       {
         type: 'h2',
@@ -1470,10 +1530,10 @@ export const blogs = [
         type: 'table',
         headers: ["App Type", "Price Range (PKR)"],
         rows: [
-          ["Simple app (single platform)", "PKR 150,000 – 350,000"],
-          ["Cross-platform app (Android + iOS)", "PKR 300,000 – 700,000"],
-          ["Native app (Android + iOS separately)", "PKR 500,000 – 1,200,000"],
-          ["App with backend, API & admin panel", "PKR 600,000 – 2,000,000+"],
+          ["Simple app (single platform)", "PKR 150,000 to 350,000"],
+          ["Cross-platform app (Android + iOS)", "PKR 300,000 to 700,000"],
+          ["Native app (Android + iOS separately)", "PKR 500,000 to 1,200,000"],
+          ["App with backend, API & admin panel", "PKR 600,000 to 2,000,000+"],
         ],
       },
       {
@@ -1487,10 +1547,10 @@ export const blogs = [
       {
         type: 'ul',
         items: [
-          "Phone number login with OTP — many users prefer it to email and passwords.",
+          "Phone number login with OTP, many users prefer it to email and passwords.",
           "Cash on Delivery alongside local wallets and card payments where relevant.",
           "Urdu language support if your audience prefers it.",
-          "Push notifications for order updates, reminders and offers — used thoughtfully, not excessively.",
+          "Push notifications for order updates, reminders and offers, used thoughtfully, not excessively.",
           "Light app size and good performance on mid-range phones and slower connections.",
           "Offline-friendly behaviour where possible, such as viewing past orders without internet.",
           "WhatsApp or in-app chat support.",
@@ -1504,13 +1564,13 @@ export const blogs = [
       {
         type: 'ol',
         items: [
-          "Discovery — define the goal, target users, core features and success metrics.",
-          "Planning — user flows, feature list, technology choices, timeline and budget.",
-          "UI/UX design — wireframes and visual designs, reviewed and refined before development.",
-          "Development — building the app, backend and admin panel in stages with regular demos.",
-          "Testing — on real Android and iOS devices, different screen sizes and network conditions.",
-          "Launch — preparing store listings and submitting to Google Play and the App Store.",
-          "Support and growth — fixing issues, monitoring performance and adding features based on real usage.",
+          "Discovery: define the goal, target users, core features and success metrics.",
+          "Planning: user flows, feature list, technology choices, timeline and budget.",
+          "UI/UX design: wireframes and visual designs, reviewed and refined before development.",
+          "Development: building the app, backend and admin panel in stages with regular demos.",
+          "Testing: on real Android and iOS devices, different screen sizes and network conditions.",
+          "Launch: preparing store listings and submitting to Google Play and the App Store.",
+          "Support and growth: fixing issues, monitoring performance and adding features based on real usage.",
         ],
       },
       {
@@ -1538,7 +1598,7 @@ export const blogs = [
         items: [
           "List every feature you want, then mark each one as 'must have', 'nice to have' or 'later'.",
           "Keep only the 'must have' features for launch.",
-          "Define what success looks like — for example, the number of weekly orders through the app.",
+          "Define what success looks like, for example, the number of weekly orders through the app.",
           "Plan how you will collect feedback from early users.",
           "Schedule the second version based on real data rather than guesses.",
         ],
@@ -1609,7 +1669,7 @@ export const blogs = [
       },
       {
         type: 'p',
-        text: "Selections Technologies designs and builds cross-platform and native mobile apps, complete with backends and admin panels, for businesses in Pakistan and the UK. Book a free consultation to discuss your idea — we will help you define the right features, choose the best approach and give you a clear quote and timeline.",
+        text: "Selections Technologies offers [mobile app development](/services/mobile-app-development) for cross-platform and native apps, complete with backends and admin panels, for businesses in Pakistan and the UK. [Book a free consultation](/book-demo) to discuss your idea, we will help you define the right features, choose the best approach and give you a clear quote and timeline.",
       },
     ],
   },
@@ -1618,17 +1678,19 @@ export const blogs = [
     id: 7,
     slug: 'ai-chatbots-for-business-pakistan-2025',
     title: 'AI Chatbots for Business: How Pakistani Companies Are Automating Customer Support in 2025',
-    metaTitle: 'AI Chatbots for Business in Pakistan 2025 — Complete Guide',
+    metaTitle: 'AI Chatbots for Business in Pakistan 2025: Complete Guide',
     metaDescription: 'How Pakistani businesses are using AI chatbots on WhatsApp, Facebook, and websites to automate customer support, generate leads, and cut response times in 2025.',
     keywords: 'ai chatbot pakistan, whatsapp chatbot pakistan, chatgpt integration pakistan, customer support automation pakistan, ai automation business pakistan 2025, website chatbot pakistan',
     category: 'AI & Automation',
     categoryColor: 'text-indigo-600 bg-indigo-50 border-indigo-200',
     author: 'Selections Technologies',
     date: '2025-06-24',
+    updated: '2026-11-14',
     readTime: '9 min read',
     excerpt: 'AI chatbots are helping Pakistani businesses answer customer questions instantly, capture leads around the clock, and cut support costs. Here is how they work and how to get started in 2025.',
     coverGradient: 'linear-gradient(135deg, #6366f1 0%, #4338ca 100%)',
     icon: 'ai',
+    services: ['ai-chatbot-development', 'ai-automation', 'crm-development'],
     content: [
       {
         type: 'p',
@@ -1636,7 +1698,7 @@ export const blogs = [
       },
       {
         type: 'p',
-        text: "AI chatbots are changing that. Trained on your own business information, a modern chatbot can answer common questions instantly, capture lead details, take simple orders and book appointments around the clock — and hand the conversation to your team when a human is needed. This guide explains what AI chatbots can realistically do, where they work best, how a chatbot project runs, what it costs and how to get started.",
+        text: "AI chatbots are changing that. Trained on your own business information, a modern chatbot can answer common questions instantly, capture lead details, take simple orders and book appointments around the clock, and hand the conversation to your team when a human is needed. This guide explains what AI chatbots can realistically do, where they work best, how a chatbot project runs, what it costs and how to get started.",
       },
       {
         type: 'h2',
@@ -1644,7 +1706,7 @@ export const blogs = [
       },
       {
         type: 'p',
-        text: "A chatbot is software that holds conversations with customers through text, on your website, WhatsApp, Facebook Messenger or Instagram. Older chatbots followed rigid menus: press 1 for prices, press 2 for location. Modern AI chatbots use large language models to understand questions written naturally — including spelling mistakes, mixed English and Roman Urdu, and follow-up questions — and reply in a natural, helpful way.",
+        text: "A chatbot is software that holds conversations with customers through text, on your website, WhatsApp, Facebook Messenger or Instagram. Older chatbots followed rigid menus: press 1 for prices, press 2 for location. Modern AI chatbots use large language models to understand questions written naturally (including spelling mistakes, mixed English and Roman Urdu, and follow-up questions) and reply in a natural, helpful way.",
       },
       {
         type: 'p',
@@ -1658,7 +1720,7 @@ export const blogs = [
         type: 'ul',
         items: [
           "Answer frequently asked questions about products, services, prices, delivery and policies instantly.",
-          "Qualify leads by asking the right questions — budget, location, requirements, timeline — and pass hot leads to your sales team.",
+          "Qualify leads by asking the right questions (budget, location, requirements, timeline) and pass hot leads to your sales team.",
           "Collect contact details from website visitors before they leave.",
           "Take simple orders or bookings and confirm details with the customer.",
           "Share order status and delivery updates when connected to your systems.",
@@ -1675,7 +1737,7 @@ export const blogs = [
         type: 'table',
         headers: ["Channel", "Common Use Case in Pakistan"],
         rows: [
-          ["WhatsApp Business API", "Order taking, delivery updates, FAQ answers — the most used channel"],
+          ["WhatsApp Business API", "Order taking, delivery updates, FAQ answers, the most used channel"],
           ["Website Live Chat", "Capturing leads from visitors before they leave the site"],
           ["Facebook / Instagram Messenger", "Responding to comments and DMs from social media ads"],
           ["Internal Tools", "Answering employee HR or IT questions automatically"],
@@ -1696,7 +1758,7 @@ export const blogs = [
           "More leads captured from the traffic and ads you are already paying for.",
           "Less time spent by your team answering the same questions repeatedly.",
           "Consistent, accurate answers instead of different replies from different staff members.",
-          "Useful insights from conversations — what customers ask most, where they hesitate and what they want that you do not offer yet.",
+          "Useful insights from conversations: what customers ask most, where they hesitate and what they want that you do not offer yet.",
           "The ability to handle sudden spikes in messages during sales or campaigns.",
         ],
       },
@@ -1707,12 +1769,12 @@ export const blogs = [
       {
         type: 'ol',
         items: [
-          "Discovery — identify the questions your team answers most, the channels customers use and the goals: fewer repetitive messages, more leads, faster orders or all three.",
-          "Knowledge preparation — gather and organise accurate information: services, prices, policies, FAQs, product details and contact rules.",
-          "Conversation design — decide the chatbot's tone, what it should and should not answer, when it should ask for contact details and when to hand over to a human.",
-          "Build and integration — connect the chatbot to your website, WhatsApp or social channels, and to tools such as your CRM, Google Sheets, email or booking calendar.",
-          "Testing — test with real questions, including tricky and unusual ones, and refine answers and boundaries.",
-          "Launch and monitoring — review conversations regularly, update information when prices or policies change, and improve the chatbot over time.",
+          "Discovery: identify the questions your team answers most, the channels customers use and the goals: fewer repetitive messages, more leads, faster orders or all three.",
+          "Knowledge preparation: gather and organise accurate information: services, prices, policies, FAQs, product details and contact rules.",
+          "Conversation design: decide the chatbot's tone, what it should and should not answer, when it should ask for contact details and when to hand over to a human.",
+          "Build and integration: connect the chatbot to your website, WhatsApp or social channels, and to tools such as your CRM, Google Sheets, email or booking calendar.",
+          "Testing: test with real questions, including tricky and unusual ones, and refine answers and boundaries.",
+          "Launch and monitoring: review conversations regularly, update information when prices or policies change, and improve the chatbot over time.",
         ],
       },
       {
@@ -1725,7 +1787,7 @@ export const blogs = [
       },
       {
         type: 'h2',
-        text: "Common Concerns — Answered",
+        text: "Common Concerns: Answered",
       },
       {
         type: 'h3',
@@ -1733,7 +1795,7 @@ export const blogs = [
       },
       {
         type: 'p',
-        text: "Modern AI chatbots write naturally and can match your brand's tone — formal for a law firm, friendly for a clothing brand. They also understand questions written in different styles, including Roman Urdu and mixed language, which is common in Pakistan.",
+        text: "Modern AI chatbots write naturally and can match your brand's tone: formal for a law firm, friendly for a clothing brand. They also understand questions written in different styles, including Roman Urdu and mixed language, which is common in Pakistan.",
       },
       {
         type: 'h3',
@@ -1757,7 +1819,7 @@ export const blogs = [
       },
       {
         type: 'p',
-        text: "In most businesses, chatbots take over repetitive questions so staff can focus on conversations that need a human touch — closing sales, handling complaints and building relationships. It usually improves the team's productivity rather than replacing it.",
+        text: "In most businesses, chatbots take over repetitive questions so staff can focus on conversations that need a human touch, closing sales, handling complaints and building relationships. It usually improves the team's productivity rather than replacing it.",
       },
       {
         type: 'h2',
@@ -1771,9 +1833,9 @@ export const blogs = [
         type: 'table',
         headers: ["Type", "Price Range (PKR)"],
         rows: [
-          ["Basic FAQ chatbot (website only)", "PKR 30,000 – 70,000 (one-time)"],
-          ["WhatsApp Business API chatbot", "PKR 60,000 – 150,000 (setup) + monthly messaging fees"],
-          ["Advanced chatbot with order-taking & CRM integration", "PKR 150,000 – 400,000+"],
+          ["Basic FAQ chatbot (website only)", "PKR 30,000 to 70,000 (one-time)"],
+          ["WhatsApp Business API chatbot", "PKR 60,000 to 150,000 (setup) + monthly messaging fees"],
+          ["Advanced chatbot with order-taking & CRM integration", "PKR 150,000 to 400,000+"],
         ],
       },
       {
@@ -1810,7 +1872,7 @@ export const blogs = [
       },
       {
         type: 'p',
-        text: "Property ads attract many enquiries, but only some are serious buyers. A chatbot asks qualifying questions — preferred area, budget, property type and timeline — shares matching listings and schedules viewings with the right agent. Agents spend their time with qualified prospects rather than answering the same basic questions.",
+        text: "Property ads attract many enquiries, but only some are serious buyers. A chatbot asks qualifying questions (preferred area, budget, property type and timeline) shares matching listings and schedules viewings with the right agent. Agents spend their time with qualified prospects rather than answering the same basic questions.",
       },
       {
         type: 'h3',
@@ -1830,7 +1892,7 @@ export const blogs = [
           "Ask to see a working demo with real business information, not just slides.",
           "Check how the chatbot handles questions it cannot answer and how hand-over to humans works.",
           "Confirm which channels and integrations are included, and what costs extra.",
-          "Understand the ongoing costs — AI usage, WhatsApp charges, hosting and updates.",
+          "Understand the ongoing costs: AI usage, WhatsApp charges, hosting and updates.",
           "Ask who owns the chatbot setup, conversation data and connected accounts.",
           "Make sure you can update information such as prices and policies easily, or that updates are included in support.",
         ],
@@ -1842,12 +1904,12 @@ export const blogs = [
       {
         type: 'ul',
         items: [
-          "Response time — how quickly customers get a first answer.",
-          "Resolution rate — how many conversations are fully handled without staff.",
-          "Leads captured — contact details and qualified enquiries collected.",
-          "Conversion rate — how many chatbot conversations lead to orders or bookings.",
-          "Hand-over rate and reasons — which questions still need humans, and whether the chatbot can learn to answer them.",
-          "Customer feedback — whether people found the chatbot helpful.",
+          "Response time: how quickly customers get a first answer.",
+          "Resolution rate: how many conversations are fully handled without staff.",
+          "Leads captured: contact details and qualified enquiries collected.",
+          "Conversion rate: how many chatbot conversations lead to orders or bookings.",
+          "Hand-over rate and reasons: which questions still need humans, and whether the chatbot can learn to answer them.",
+          "Customer feedback: whether people found the chatbot helpful.",
         ],
       },
       {
@@ -1874,11 +1936,11 @@ export const blogs = [
       },
       {
         type: 'p',
-        text: "Start small and focused. Pick one channel — usually WhatsApp or your website — and one clear goal, such as answering the top twenty customer questions or capturing leads from ad traffic. Launch, review real conversations, improve, then expand to more channels and integrations.",
+        text: "Start small and focused. Pick one channel (usually WhatsApp or your website) and one clear goal, such as answering the top twenty customer questions or capturing leads from ad traffic. Launch, review real conversations, improve, then expand to more channels and integrations.",
       },
       {
         type: 'p',
-        text: "Selections Technologies builds AI chatbots and automation for businesses in Pakistan and the UK — trained on your information, connected to your website, WhatsApp, CRM and calendar, and designed to hand over to your team when needed. Book a free demo and we will show you what a chatbot could handle for your business.",
+        text: "Selections Technologies builds [AI chatbots](/services/ai-chatbot-development) and [AI automation](/services/ai-automation) for businesses in Pakistan and the UK, trained on your information, connected to your website, WhatsApp, [CRM](/services/crm-development) and calendar, and designed to hand over to your team when needed. [Book a free demo](/book-demo) and we will show you what a chatbot could handle for your business.",
       },
     ],
   },
@@ -1886,22 +1948,24 @@ export const blogs = [
   {
     id: 8,
     slug: 'how-to-choose-web-development-agency-in-pakistan',
-    title: 'How to Choose the Right Web Development Agency in Pakistan (2025 Checklist)',
-    metaTitle: 'How to Choose a Web Development Agency in Pakistan 2025 — Checklist',
-    metaDescription: 'A practical checklist for choosing a web development agency in Pakistan — what to check in their portfolio, contracts, pricing, and support before you sign.',
-    keywords: 'web development agency pakistan, best web developer pakistan, how to choose web developer pakistan, hire web development company pakistan, website agency pakistan 2025, choosing an IT company pakistan',
+    title: 'How to Choose the Right Web Development Agency in Pakistan (2026 Checklist)',
+    metaTitle: 'How to Choose a Web Development Agency in Pakistan 2026: Checklist',
+    metaDescription: 'A practical checklist for choosing a web development agency in Pakistan: what to check in their portfolio, contracts, pricing, and support before you sign.',
+    keywords: 'web development agency pakistan, best web developer pakistan, how to choose web developer pakistan, hire web development company pakistan, website agency pakistan 2026, choosing an IT company pakistan',
     category: 'Business Tips',
     categoryColor: 'text-cyan-600 bg-cyan-50 border-cyan-200',
     author: 'Selections Technologies',
     date: '2025-06-20',
+    updated: '2026-11-14',
     readTime: '9 min read',
-    excerpt: 'Not every agency that builds websites will build you the right one. Here is a practical checklist for choosing a trustworthy web development agency in Pakistan in 2025.',
+    excerpt: 'Not every agency that builds websites will build you the right one. Here is a practical checklist for choosing a trustworthy web development agency in Pakistan in 2026.',
     coverGradient: 'linear-gradient(135deg, #06b6d4 0%, #0891b2 100%)',
     icon: 'agency',
+    services: ['web-development', 'it-consulting', 'custom-software-development'],
     content: [
       {
         type: 'p',
-        text: "Choosing a web development agency is one of the most important decisions you will make for your business's online presence. The right partner delivers a fast, secure website that brings in customers and supports you as you grow. The wrong one can leave you with missed deadlines, a site you cannot update, security problems — or, in the worst cases, a domain and hosting account you do not even control.",
+        text: "Choosing a web development agency is one of the most important decisions you will make for your business's online presence. The right partner delivers a fast, secure website that brings in customers and supports you as you grow. The wrong one can leave you with missed deadlines, a site you cannot update, security problems, or, in the worst cases, a domain and hosting account you do not even control.",
       },
       {
         type: 'p',
@@ -1913,7 +1977,7 @@ export const blogs = [
       },
       {
         type: 'p',
-        text: "Agencies can only give accurate quotes if you explain what you want. Prepare a short brief — even one page helps — covering:",
+        text: "Agencies can only give accurate quotes if you explain what you want. Prepare a short brief (even one page helps) covering:",
       },
       {
         type: 'ul',
@@ -1936,7 +2000,7 @@ export const blogs = [
       },
       {
         type: 'p',
-        text: "A portfolio shows what an agency has really delivered. Look beyond screenshots — open the live websites on your phone and laptop.",
+        text: "A portfolio shows what an agency has really delivered. Look beyond screenshots, open the live websites on your phone and laptop.",
       },
       {
         type: 'ul',
@@ -1969,9 +2033,9 @@ export const blogs = [
         headers: ["Ask About", "Why It Matters"],
         rows: [
           ["Number of design revisions included", "Unlimited revision requests without limits often cause project delays and disputes"],
-          ["Who owns the code and domain", "Some agencies retain control of your domain or hosting — always insist on ownership"],
+          ["Who owns the code and domain", "Some agencies retain control of your domain or hosting, always insist on ownership"],
           ["Post-launch support period", "Bugs typically surface in the first 30 days of real use"],
-          ["Content and image sourcing", "Clarify whether you provide content or the agency writes/sources it — and at what cost"],
+          ["Content and image sourcing", "Clarify whether you provide content or the agency writes/sources it, and at what cost"],
           ["Licensed themes and plugins", "Nulled (pirated) themes are a major security risk and often break after updates"],
         ],
       },
@@ -2034,7 +2098,7 @@ export const blogs = [
       },
       {
         type: 'p',
-        text: "Agree on how and how often you will receive updates — weekly calls, WhatsApp updates, project management tools or demos at each milestone. A clear timeline with milestones helps everyone stay on track. Remember that timelines depend on both sides: delays in providing content or feedback will move the launch date too.",
+        text: "Agree on how and how often you will receive updates, weekly calls, WhatsApp updates, project management tools or demos at each milestone. A clear timeline with milestones helps everyone stay on track. Remember that timelines depend on both sides: delays in providing content or feedback will move the launch date too.",
       },
       {
         type: 'h2',
@@ -2107,7 +2171,7 @@ export const blogs = [
       },
       {
         type: 'p',
-        text: "Skilled freelancers can be a great choice for smaller, well-defined projects and can cost less. Agencies usually offer a wider range of skills — design, development, SEO, content and support — plus continuity if one team member is unavailable. For business-critical websites, online stores and custom applications, the structure and accountability of an established team is often worth the difference.",
+        text: "Skilled freelancers can be a great choice for smaller, well-defined projects and can cost less. Agencies usually offer a wider range of skills (design, development, SEO, content and support) plus continuity if one team member is unavailable. For business-critical websites, online stores and custom applications, the structure and accountability of an established team is often worth the difference.",
       },
       {
         type: 'h2',
@@ -2145,11 +2209,11 @@ export const blogs = [
       },
       {
         type: 'p',
-        text: "At Selections Technologies, we put scope, timelines and costs in writing before any work starts, use licensed software only, and make sure you own your domain, content and website. Our team designs, builds and supports websites, online stores and custom applications for businesses in Pakistan and the UK, and you can speak directly with our leadership team throughout your project.",
+        text: "At Selections Technologies, we put scope, timelines and costs in writing before any work starts, use licensed software only, and make sure you own your domain, content and website. Our team designs, builds and supports [websites](/services/web-development), [online stores](/services/ecommerce-solutions) and [custom applications](/services/custom-software-development) for businesses in Pakistan and the UK, and you can speak directly with our leadership team throughout your project.",
       },
       {
         type: 'p',
-        text: "Book a free consultation to discuss your project. We will answer every question on this checklist openly — and if we are not the right fit, we will tell you.",
+        text: "[Book a free consultation](/book-demo) to discuss your project, or browse our [portfolio](/portfolio) first. We will answer every question on this checklist openly, and if we are not the right fit, we will tell you.",
       },
     ],
   },
@@ -2157,22 +2221,24 @@ export const blogs = [
   {
     id: 9,
     slug: 'website-security-essentials-pakistani-businesses',
-    title: 'Website Security Essentials Every Pakistani Business Should Know (2025)',
-    metaTitle: 'Website Security for Pakistani Businesses 2025 — Essential Guide',
-    metaDescription: 'Practical website security tips for Pakistani businesses in 2025 — SSL, backups, malware protection, secure payments, and how to avoid the most common hacks.',
-    keywords: 'website security pakistan, secure website pakistan, website hacked pakistan, ssl certificate pakistan, malware protection website pakistan, ecommerce security pakistan 2025, cybersecurity small business pakistan',
+    title: 'Website Security Essentials Every Pakistani Business Should Know (2026)',
+    metaTitle: 'Website Security for Pakistani Businesses 2026: Essential Guide',
+    metaDescription: 'Practical website security tips for Pakistani businesses in 2026, SSL, backups, malware protection, secure payments, and how to avoid the most common hacks.',
+    keywords: 'website security pakistan, secure website pakistan, website hacked pakistan, ssl certificate pakistan, malware protection website pakistan, ecommerce security pakistan 2026, cybersecurity small business pakistan',
     category: 'Security',
     categoryColor: 'text-rose-600 bg-rose-50 border-rose-200',
     author: 'Selections Technologies',
     date: '2025-06-16',
+    updated: '2026-11-14',
     readTime: '8 min read',
-    excerpt: 'Hacked websites, stolen customer data, and blacklisted domains cost Pakistani businesses far more than the price of prevention. Here are the security essentials every business website needs in 2025.',
+    excerpt: 'Hacked websites, stolen customer data, and blacklisted domains cost Pakistani businesses far more than the price of prevention. Here are the security essentials every business website needs in 2026.',
     coverGradient: 'linear-gradient(135deg, #f43f5e 0%, #be123c 100%)',
     icon: 'security',
+    services: ['web-development', 'it-consulting', 'wordpress-development'],
     content: [
       {
         type: 'p',
-        text: "Most business owners think about website security only after something goes wrong: the homepage suddenly shows spam links, customers report warnings in their browser, Google flags the site as dangerous, or the website simply disappears. By then, the damage is already done — lost sales, lost trust and an expensive clean-up.",
+        text: "Most business owners think about website security only after something goes wrong: the homepage suddenly shows spam links, customers report warnings in their browser, Google flags the site as dangerous, or the website simply disappears. By then, the damage is already done, lost sales, lost trust and an expensive clean-up.",
       },
       {
         type: 'p',
@@ -2290,7 +2356,7 @@ export const blogs = [
           "Limit the number of failed login attempts to block automated password guessing.",
           "Use CAPTCHA or similar protection on login and contact forms to reduce bots and spam.",
           "Review the list of users with admin access regularly and remove anyone who no longer needs it, such as former employees or developers.",
-          "Use the lowest level of access each person needs — an editor does not need administrator rights.",
+          "Use the lowest level of access each person needs, an editor does not need administrator rights.",
           "Enable activity logs so you can see who changed what, and when.",
         ],
       },
@@ -2307,7 +2373,7 @@ export const blogs = [
         items: [
           "Take a backup before updating.",
           "Apply security updates promptly.",
-          "Remove themes and plugins you are not using — even inactive ones can be exploited.",
+          "Remove themes and plugins you are not using, even inactive ones can be exploited.",
           "Test important functions like forms and checkout after updates.",
           "If nobody in your team handles updates, arrange a maintenance plan with a trusted developer.",
         ],
@@ -2378,7 +2444,7 @@ export const blogs = [
       {
         type: 'ol',
         items: [
-          "Stay calm and act quickly — the longer an infection stays, the more damage it can do.",
+          "Stay calm and act quickly, the longer an infection stays, the more damage it can do.",
           "Change all passwords: website admin, hosting, database, FTP/SFTP, domain registrar and email. Enable 2FA.",
           "Contact your hosting provider; they may be able to identify the issue and help restore a clean backup.",
           "Identify when the hack happened and restore from a clean backup taken before that date, if available.",
@@ -2395,7 +2461,7 @@ export const blogs = [
       },
       {
         type: 'p',
-        text: "Many security incidents start with people rather than technology: a staff member clicking a fake login link, sharing a password on WhatsApp or installing an unknown plugin. Spend a little time explaining the basics to everyone who has access to your website, hosting or business email — how to spot phishing emails, why passwords must never be shared, and who to contact if something looks wrong.",
+        text: "Many security incidents start with people rather than technology: a staff member clicking a fake login link, sharing a password on WhatsApp or installing an unknown plugin. Spend a little time explaining the basics to everyone who has access to your website, hosting or business email, how to spot phishing emails, why passwords must never be shared, and who to contact if something looks wrong.",
       },
       {
         type: 'h2',
@@ -2418,7 +2484,7 @@ export const blogs = [
       },
       {
         type: 'p',
-        text: "Website security is not a one-time setup; it is ongoing care. If you would rather focus on your business, Selections Technologies offers website maintenance and care plans that cover updates, backups, security monitoring and fast support. We also build new websites with security in mind from day one and help businesses recover and harden hacked sites. Book a free consultation and we will review your website's security and recommend the steps that matter most.",
+        text: "Website security is not a one-time setup; it is ongoing care. If you would rather focus on your business, Selections Technologies offers website maintenance and care plans that cover updates, backups, security monitoring and fast support. We also [build new websites](/services/web-development) with security in mind from day one, run [IT security audits](/services/it-consulting) and help businesses recover and harden hacked sites. [Book a free consultation](/book-demo) and we will review your website's security and recommend the steps that matter most.",
       },
     ],
   },

@@ -2,6 +2,8 @@ import { useParams, Link, Navigate } from 'react-router-dom'
 import { m } from 'framer-motion'
 import SEO from '../components/SEO'
 import { blogs } from '../data/blogs'
+import { getService } from '../data/services'
+import RichText from '../components/RichText'
 import { HiArrowLeft, HiClock, HiUser, HiArrowRight, HiOutlineScale, HiOutlineCurrencyDollar, HiOutlineSearch, HiOutlineDeviceMobile, HiOutlineClipboardCheck, HiOutlineShieldCheck, HiOutlineCalendar } from 'react-icons/hi'
 import { FaWhatsapp, FaShopify } from 'react-icons/fa'
 import { MdCampaign, MdSmartToy } from 'react-icons/md'
@@ -33,7 +35,7 @@ const slugify = (s) => s.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/
 function ContentBlock({ block }) {
   switch (block.type) {
     case 'p':
-      return <p className="text-slate-600 leading-relaxed text-base sm:text-[17px] mb-5">{block.text}</p>
+      return <p className="text-slate-600 leading-relaxed text-base sm:text-[17px] mb-5"><RichText text={block.text} /></p>
     case 'h2':
       return (
         <h2 id={slugify(block.text)} className="scroll-mt-28 text-2xl sm:text-[28px] font-extrabold text-navy mt-12 mb-4 leading-tight">
@@ -48,7 +50,7 @@ function ContentBlock({ block }) {
           {block.items.map((item, i) => (
             <li key={i} className="flex items-start gap-3 text-slate-600 text-base leading-relaxed">
               <span className="mt-2.5 w-1.5 h-1.5 rounded-full bg-brand-blue shrink-0" />
-              {item}
+              <span><RichText text={item} /></span>
             </li>
           ))}
         </ul>
@@ -59,7 +61,7 @@ function ContentBlock({ block }) {
           {block.items.map((item, i) => (
             <li key={i} className="flex items-start gap-3 text-slate-600 text-base leading-relaxed">
               <span className="shrink-0 w-6 h-6 rounded-full bg-brand-blue/10 text-brand-blue text-xs font-bold flex items-center justify-center mt-0.5">{i + 1}</span>
-              {item}
+              <span><RichText text={item} /></span>
             </li>
           ))}
         </ol>
@@ -68,7 +70,7 @@ function ContentBlock({ block }) {
       return (
         <div className="my-6 p-5 rounded-2xl bg-brand-blue/5 border border-brand-blue/20 flex items-start gap-3">
           <span className="text-brand-blue text-lg mt-0.5 shrink-0">💡</span>
-          <p className="text-brand-blue text-[15px] font-medium leading-relaxed">{block.text}</p>
+          <p className="text-brand-blue text-[15px] font-medium leading-relaxed"><RichText text={block.text} /></p>
         </div>
       )
     case 'table':
@@ -112,6 +114,7 @@ export default function BlogPost() {
     ...blogs.filter((b) => b.slug !== slug && b.category === post.category),
     ...blogs.filter((b) => b.slug !== slug && b.category !== post.category),
   ].slice(0, 4)
+  const postServices = (post.services || []).map(getService).filter(Boolean)
   const prev = blogs[currentIndex - 1] || null
   const next = blogs[currentIndex + 1] || null
 
@@ -122,7 +125,7 @@ export default function BlogPost() {
     description: post.metaDescription,
     url: `https://selectionstechnologies.com/blog/${post.slug}`,
     datePublished: post.date,
-    dateModified: post.date,
+    dateModified: post.updated || post.date,
     author: {
       '@type': 'Organization',
       name: post.author,
@@ -276,6 +279,27 @@ export default function BlogPost() {
                     <FaWhatsapp size={16} /> WhatsApp Us
                   </a>
                 </div>
+
+                {/* Related services - internal links from blog to service pages */}
+                {postServices.length > 0 && (
+                  <div className="rounded-2xl bg-white border border-slate-100 shadow-sm p-5">
+                    <h3 className="font-extrabold text-navy text-base mb-4">Related Services</h3>
+                    <div className="space-y-2">
+                      {postServices.map((s) => {
+                        const SIcon = s.icon
+                        return (
+                          <Link key={s.slug} to={`/services/${s.slug}`} className="group -mx-2 flex items-center gap-3 rounded-xl p-2 hover:bg-surface transition-colors">
+                            <span className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl ${s.iconBg}`}>
+                              <SIcon className={s.iconColor} size={18} />
+                            </span>
+                            <span className="min-w-0 flex-1 text-sm font-semibold text-navy leading-snug group-hover:text-brand-blue transition-colors">{s.title}</span>
+                            <HiArrowRight className="shrink-0 text-slate-300 group-hover:text-brand-blue transition-colors" size={15} />
+                          </Link>
+                        )
+                      })}
+                    </div>
+                  </div>
+                )}
 
                 {/* Related Posts */}
                 <div className="rounded-2xl bg-white border border-slate-100 shadow-sm p-5">

@@ -1,10 +1,12 @@
 import { useParams, Link } from 'react-router-dom'
 import { m } from 'framer-motion'
-import { HiArrowRight, HiCheck, HiChevronDown, HiChevronRight } from 'react-icons/hi'
+import { HiArrowRight, HiCheck, HiChevronDown, HiChevronRight, HiClock } from 'react-icons/hi'
 import { FaWhatsapp } from 'react-icons/fa'
 import SEO from '../components/SEO'
 import NotFound from './NotFound'
+import RichText, { stripLinks } from '../components/RichText'
 import { getService, process } from '../data/services'
+import { blogIndex } from '../data/blogIndex'
 
 const BASE = 'https://selectionstechnologies.com'
 
@@ -48,7 +50,7 @@ function buildSchema(service) {
       mainEntity: service.faqs.map(({ q, a }) => ({
         '@type': 'Question',
         name: q,
-        acceptedAnswer: { '@type': 'Answer', text: a },
+        acceptedAnswer: { '@type': 'Answer', text: stripLinks(a) },
       })),
     },
     {
@@ -71,6 +73,8 @@ export default function ServiceDetail() {
 
   const { icon: Icon, title, tagline, intro, features, offerings, benefits, tools, faqs, iconBg, iconColor } = service
   const related = service.related.map(getService).filter(Boolean)
+  // Blog posts tagged with this service - keeps service ↔ blog internal links in sync automatically
+  const guides = blogIndex.filter((b) => b.services.includes(slug)).slice(0, 3)
 
   return (
     <>
@@ -101,7 +105,7 @@ export default function ServiceDetail() {
           <div className="inline-flex w-16 h-16 mb-6 rounded-2xl items-center justify-center bg-white/10 border border-white/15 text-brand-cyan">
             <Icon size={30} />
           </div>
-          <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold text-white leading-tight mb-6">{title}</h1>
+          <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold text-white leading-tight mb-6">{service.heading || title}</h1>
           <p className="max-w-2xl mx-auto text-slate-300 text-lg leading-relaxed mb-10">{tagline}</p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -135,7 +139,7 @@ export default function ServiceDetail() {
             </h2>
             {intro.map((p) => (
               <p key={p.slice(0, 24)} className="text-slate-600 text-base sm:text-lg leading-relaxed mb-5">
-                {p}
+                <RichText text={p} />
               </p>
             ))}
           </div>
@@ -263,12 +267,51 @@ export default function ServiceDetail() {
                   <h3 className="font-semibold text-navy text-base">{q}</h3>
                   <HiChevronDown className="w-5 h-5 shrink-0 text-brand-blue transition-transform duration-300 group-open:rotate-180" />
                 </summary>
-                <p className="px-5 sm:px-6 pb-6 text-slate-600 text-sm leading-relaxed">{a}</p>
+                <p className="px-5 sm:px-6 pb-6 text-slate-600 text-sm leading-relaxed"><RichText text={a} /></p>
               </details>
             ))}
           </div>
         </div>
       </section>
+
+      {/* ─── Guides & Insights (internal links to blog) ───── */}
+      {guides.length > 0 && (
+        <section className="py-20 bg-white border-t border-slate-100">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="text-center max-w-2xl mx-auto mb-10">
+              <span className="inline-block px-4 py-1.5 rounded-full bg-brand-blue/10 text-blue-700 text-xs font-semibold tracking-widest uppercase mb-4">
+                Guides &amp; Insights
+              </span>
+              <h2 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight">
+                Learn More About <span className="text-gradient">{title}</span>
+              </h2>
+            </div>
+            <div className="grid md:grid-cols-3 gap-6">
+              {guides.map((g) => (
+                <Link
+                  key={g.slug}
+                  to={`/blog/${g.slug}`}
+                  className="group flex flex-col overflow-hidden rounded-2xl bg-white border border-slate-200 hover:border-brand-blue/30 hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
+                >
+                  <span className="block h-2" style={{ background: g.coverGradient }} />
+                  <span className="flex flex-1 flex-col p-6">
+                    <span className="mb-3 flex items-center gap-2 text-xs text-slate-500">
+                      <span className="font-semibold text-brand-blue">{g.category}</span>
+                      <span>·</span>
+                      <HiClock className="w-3.5 h-3.5" /> {g.readTime}
+                    </span>
+                    <span className="block text-base font-bold text-navy leading-snug mb-2 group-hover:text-brand-blue transition-colors">{g.title}</span>
+                    <span className="block text-sm text-slate-500 leading-relaxed line-clamp-3 mb-4">{g.excerpt}</span>
+                    <span className="mt-auto inline-flex items-center gap-1.5 text-sm font-semibold text-brand-blue group-hover:gap-3 transition-all">
+                      Read the guide <HiArrowRight />
+                    </span>
+                  </span>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* ─── Related Services ─────────────────────────────── */}
       {related.length > 0 && (
@@ -308,7 +351,7 @@ export default function ServiceDetail() {
         <div className="relative max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl sm:text-4xl font-extrabold text-white mb-4">Ready to Get Started?</h2>
           <p className="text-blue-100 text-lg mb-8">
-            Tell us about your project and get a free, no-obligation quote — or explore our all-in-one growth packages.
+            Tell us about your project and get a free, no-obligation quote, or explore our all-in-one growth packages.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
@@ -324,6 +367,11 @@ export default function ServiceDetail() {
               View Pricing Plans
             </Link>
           </div>
+          <nav aria-label="Before you decide" className="mt-8 flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-blue-100">
+            <Link to="/portfolio" className="underline underline-offset-4 decoration-white/30 hover:text-white hover:decoration-white transition-colors">See our work</Link>
+            <Link to="/refund-policy" className="underline underline-offset-4 decoration-white/30 hover:text-white hover:decoration-white transition-colors">Refund policy</Link>
+            <Link to="/security" className="underline underline-offset-4 decoration-white/30 hover:text-white hover:decoration-white transition-colors">How we keep your data secure</Link>
+          </nav>
         </div>
       </section>
     </>

@@ -50,7 +50,7 @@ export default function CookiePolicy() {
         description: 'Which cookies the Selections Technologies website uses, why, and how you can manage them.',
       }}
       title="Cookie Policy"
-      intro="What cookies this website uses — and, just as importantly, what it does not."
+      intro="What cookies this website uses, and, just as importantly, what it does not."
       summary={summary}
       sections={sections}
     />

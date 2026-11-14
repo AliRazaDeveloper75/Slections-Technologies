@@ -4,7 +4,7 @@ const sections = [
   {
     title: 'Security in Everything We Build',
     body: [
-      'Security is part of every website, store and app we deliver — not an optional extra. As standard, the projects we build include:',
+      'Security is part of every website, store and app we deliver, not an optional extra. As standard, the projects we build include:',
       [
         'HTTPS/SSL so all data between your visitors and your site is encrypted.',
         'Up-to-date software, themes and plugins from trusted sources.',
@@ -32,7 +32,7 @@ const sections = [
         'We use reputable, secure providers for email, file storage and hosting.',
         'Our team accounts are protected with strong passwords and two-factor authentication.',
         'Client files and data are only kept for as long as they are needed.',
-        'Payments are handled by trusted payment providers — we never store card details.',
+        'Payments are handled by trusted payment providers, we never store card details.',
       ],
     ],
   },
@@ -70,10 +70,10 @@ export default function Security() {
       seo={{
         title: 'Security',
         description:
-          'How Selections Technologies keeps your website, logins and data secure — from HTTPS and backups to access control and responsible disclosure.',
+          'How Selections Technologies keeps your website, logins and data secure, from HTTPS and backups to access control and responsible disclosure.',
       }}
       title="Security"
-      intro="How we keep your website, your logins and your data safe — during your project and after launch."
+      intro="How we keep your website, your logins and your data safe, during your project and after launch."
       summary={summary}
       sections={sections}
     />

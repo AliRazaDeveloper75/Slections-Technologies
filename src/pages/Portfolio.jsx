@@ -1,9 +1,24 @@
 ﻿import { useState } from 'react'
+import { Link } from 'react-router-dom'
 import { m, AnimatePresence } from 'framer-motion'
 import SEO from '../components/SEO'
 import CountUp from '../components/CountUp'
-import { HiExternalLink, HiOutlineHome, HiOutlineShoppingCart, HiOutlineCode, HiOutlineDesktopComputer } from 'react-icons/hi'
+import { HiArrowRight, HiExternalLink, HiOutlineHome, HiOutlineShoppingCart, HiOutlineCode, HiOutlineDesktopComputer } from 'react-icons/hi'
 import { MdOutlineRestaurant } from 'react-icons/md'
+
+// Which service page each project belongs to (internal links from portfolio to services)
+const serviceFor = (project) => {
+  if (project.tech.includes('WooCommerce')) return { to: '/services/ecommerce-solutions', label: 'E-Commerce Development' }
+  if (project.tech.includes('WordPress')) return { to: '/services/wordpress-development', label: 'WordPress Development' }
+  return { to: '/services/web-development', label: 'Custom Web Development' }
+}
+
+const portfolioServices = [
+  { to: '/services/wordpress-development', title: 'WordPress Development', desc: 'Most of the sites above: fast, easy-to-edit WordPress websites for real estate, hospitality and service businesses.' },
+  { to: '/services/ecommerce-solutions', title: 'E-Commerce Solutions', desc: 'WooCommerce and Shopify stores with secure payments, delivery options and product management.' },
+  { to: '/services/web-development', title: 'Custom Web Development', desc: 'Hand-built websites and web apps in React and modern frameworks for unique requirements.' },
+  { to: '/services/seo', title: 'SEO Services', desc: 'Every project is launched SEO-ready, and our SEO team helps clients rank and grow afterwards.' },
+]
 
 const categoryIcons = {
   'Real Estate': HiOutlineHome,
@@ -39,7 +54,7 @@ const projects = [
     id: 2,
     name: 'Amica Connect',
     tagline: 'Healthcare Staffing Platform',
-    description: 'Hire fully compliant healthcare staff — faster, safer, without recruitment agencies.',
+    description: 'Hire fully compliant healthcare staff, faster, safer, without recruitment agencies.',
     tech: ['HTML', 'CSS', 'JavaScript'],
     category: 'Web Development',
     live: 'https://www.amicaconnect.com/',
@@ -485,7 +500,7 @@ const portfolioLd = {
   '@type': 'CollectionPage',
   '@id': 'https://selectionstechnologies.com/portfolio#webpage',
   url: 'https://selectionstechnologies.com/portfolio',
-  name: 'Our Portfolio — Selections Technologies',
+  name: 'Our Portfolio | Selections Technologies',
   description: 'Explore our portfolio of 42+ web development, WordPress, e-commerce, and software projects delivered across the UK and worldwide.',
   isPartOf: { '@id': 'https://selectionstechnologies.com/#website' },
 }
@@ -500,7 +515,7 @@ export default function Portfolio() {
     <>
       <SEO
         title="Portfolio | Web Development Work"
-        description="Explore 42+ real-world projects by Selections Technologies — WordPress websites, WooCommerce stores, custom web development for clients across the UK, UAE, Philippines and worldwide."
+        description="Explore 42+ real-world projects by Selections Technologies, WordPress websites, WooCommerce stores, custom web development for clients across the UK, UAE, Philippines and worldwide."
         keywords="web development portfolio UK, WordPress projects, WooCommerce store development, IT company portfolio, website development examples, Shopify developer portfolio, digital agency work UK, Selections Technologies projects, web design portfolio UK"
         canonical="/portfolio"
         ogType="website"
@@ -531,7 +546,7 @@ export default function Portfolio() {
               variants={fadeUp}
               className="max-w-2xl mx-auto text-slate-400 text-lg leading-relaxed"
             >
-              Real-world projects delivered across the UK and worldwide — from WordPress sites and WooCommerce stores to custom web solutions.
+              Real-world projects delivered across the UK and worldwide, from WordPress sites and WooCommerce stores to custom web solutions.
             </m.p>
           </m.div>
         </div>
@@ -685,7 +700,7 @@ export default function Portfolio() {
                     </p>
 
                     {/* Tech badges */}
-                    <div className="flex flex-wrap gap-1.5">
+                    <div className="flex flex-wrap gap-1.5 mb-4">
                       {project.tech.map((t) => (
                         <span
                           key={t}
@@ -695,11 +710,50 @@ export default function Portfolio() {
                         </span>
                       ))}
                     </div>
+
+                    {(() => {
+                      const svc = serviceFor(project)
+                      return (
+                        <Link
+                          to={svc.to}
+                          className="inline-flex items-center gap-1.5 text-xs font-semibold text-brand-blue hover:gap-2.5 transition-all"
+                        >
+                          Service: {svc.label} <HiArrowRight size={13} />
+                        </Link>
+                      )
+                    })()}
                   </div>
                 </m.div>
               ))}
             </m.div>
           </AnimatePresence>
+        </div>
+      </section>
+
+      {/* ─── Services behind the work ───────────────────────── */}
+      <section className="py-20 bg-white border-t border-slate-100">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center max-w-2xl mx-auto mb-10">
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight">
+              Services Behind <span className="text-gradient">These Projects</span>
+            </h2>
+            <p className="mt-3 text-slate-500">Like what you see? Explore the services we used to build them.</p>
+          </div>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            {portfolioServices.map((sv) => (
+              <Link
+                key={sv.to}
+                to={sv.to}
+                className="group p-6 rounded-2xl bg-surface border border-slate-200 hover:border-brand-blue/30 hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
+              >
+                <h3 className="text-base font-bold text-navy mb-2 group-hover:text-brand-blue transition-colors">{sv.title}</h3>
+                <p className="text-sm text-slate-500 leading-relaxed mb-4">{sv.desc}</p>
+                <span className="inline-flex items-center gap-1.5 text-sm font-semibold text-brand-blue group-hover:gap-3 transition-all">
+                  Learn more <HiArrowRight />
+                </span>
+              </Link>
+            ))}
+          </div>
         </div>
       </section>
 
@@ -719,12 +773,12 @@ export default function Portfolio() {
             <p className="text-slate-400 mb-8 text-lg">
               Let's turn your idea into a professional digital product. Get a free consultation today.
             </p>
-            <a
-              href="/contact"
+            <Link
+              to="/contact"
               className="inline-flex items-center gap-2 px-8 py-4 bg-brand-blue hover:bg-blue-500 text-white font-bold rounded-xl shadow-lg shadow-brand-blue/30 hover:shadow-brand-blue/50 hover:-translate-y-0.5 transition-all duration-200"
             >
               Start Your Project
-            </a>
+            </Link>
           </m.div>
         </div>
       </section>

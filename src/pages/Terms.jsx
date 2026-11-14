@@ -12,7 +12,7 @@ const sections = [
     title: 'Our Services',
     body: [
       'We provide website development, WordPress and Shopify development, e-commerce, custom software, CRM, mobile apps, AI chatbots, digital marketing, SEO, paid advertising, graphic design and training courses.',
-      'The exact scope of each project — features, pages, deliverables and timeline — is set out in the quote or proposal we send you. Work that is not listed there is outside the agreed scope.',
+      'The exact scope of each project (features, pages, deliverables and timeline) is set out in the quote or proposal we send you. Work that is not listed there is outside the agreed scope.',
     ],
   },
   {
@@ -95,7 +95,7 @@ const sections = [
   {
     title: 'Cancellation & Refunds',
     body: [
-      'You can cancel a project, monthly service or course by telling us in writing. What you pay or get back depends on how much work has been done — the full rules, with examples, are in our Refund Policy.',
+      'You can cancel a project, monthly service or course by telling us in writing. What you pay or get back depends on how much work has been done, the full rules, with examples, are in our Refund Policy.',
       'If you are a consumer, you may also have a 14-day cancellation right under the Consumer Contracts Regulations. Your statutory rights are not affected.',
     ],
   },
@@ -145,7 +145,7 @@ export default function Terms() {
           'Terms and conditions for website development, digital marketing, software and training services provided by Selections Technologies, Croydon, UK.',
       }}
       title="Terms & Conditions"
-      intro="How we work with you — payments, timelines, ownership and everything else agreed when you start a project with us."
+      intro="How we work with you, payments, timelines, ownership and everything else agreed when you start a project with us."
       summary={summary}
       sections={sections}
     />

@@ -35,7 +35,7 @@ const values = [
   {
     icon: HiOutlineStar,
     title: 'Excellence',
-    desc: 'We hold ourselves to the highest standards — in code quality, design, and communication.',
+    desc: 'We hold ourselves to the highest standards, in code quality, design, and communication.',
     color: 'text-amber-400',
     bg: 'bg-amber-400/10',
   },
@@ -132,7 +132,7 @@ export default function About() {
                 Selections Technologies is a technology company dedicated to delivering high-quality
                 software solutions, modern websites, and innovative digital services. Founded with a
                 vision to bridge the gap between businesses and technology, we partner with companies
-                of all sizes to craft solutions that are not just functional — but transformative.
+                of all sizes to craft solutions that are not just functional, but transformative.
               </p>
               <p className="text-slate-500 text-base leading-relaxed mb-8">
                 Our multidisciplinary team of developers, designers, and consultants brings together

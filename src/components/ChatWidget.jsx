@@ -75,7 +75,7 @@ function reply(raw) {
   }
   if (/contact|email|phone|number|address|office|location|where/.test(text)) {
     return {
-      text: '📧 info@selectionstechnologies.com\n🇬🇧 UK: +44 7448 091908 — Croydon High Street\n🇵🇰 Pakistan: +92 300 3209005 — 28 Davis Road, Lahore',
+      text: '📧 info@selectionstechnologies.com\n🇬🇧 UK: +44 7448 091908, Croydon High Street\n🇵🇰 Pakistan: +92 300 3209005, 28 Davis Road, Lahore',
       actions: [actions.contact, actions.whatsapp],
     }
   }
@@ -86,7 +86,7 @@ function reply(raw) {
     return { text: 'We run practical courses in web development, digital marketing and more.', actions: [actions.courses, actions.whatsapp] }
   }
   if (/human|agent|person|whatsapp|talk|speak|someone/.test(text)) {
-    return { text: 'Of course! Our team is happy to help — message us on WhatsApp or book a call.', actions: [actions.whatsapp, actions.demo] }
+    return { text: 'Of course! Our team is happy to help, message us on WhatsApp or book a call.', actions: [actions.whatsapp, actions.demo] }
   }
   if (/thank|thanks|shukriya|great|ok(ay)?\b/.test(text)) {
     return { text: 'You’re welcome! Anything else I can help with?', quick: true }

@@ -184,9 +184,11 @@ function FeatureCard({ menu, eyebrow, title, desc, to }) {
   )
 }
 
-// The ten services listed in the dropdown; the full list lives on /services
+// The twelve services listed in the dropdown; the full list lives on /services
 const FEATURED_SERVICES = [
   'ai-automation',
+  'ai-chatbot-development',
+  'crm-development',
   'web-development',
   'shopify-development',
   'wordpress-development',
@@ -407,7 +409,7 @@ export default function Navbar() {
 
         {/* Logo */}
         <Link to="/" className="flex items-center">
-          <img src={logo} alt="Selections Technologies — Web Development UK" className="h-12 w-auto object-contain" width="200" height="48" fetchpriority="high" />
+          <img src={logo} alt="Selections Technologies | Web Development UK" className="h-12 w-auto object-contain" width="255" height="48" fetchpriority="high" />
         </Link>
 
         {/* Desktop Nav */}
@@ -449,7 +451,7 @@ export default function Navbar() {
             Book a Demo
           </Link>
 
-          {/* Dropdown panel — pt-3 keeps the gap below the bar hoverable */}
+          {/* Dropdown panel - pt-3 keeps the gap below the bar hoverable */}
           <AnimatePresence>
             {openMenu && (
               <div

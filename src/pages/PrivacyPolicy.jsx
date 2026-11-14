@@ -108,7 +108,7 @@ const sections = [
 ]
 
 const summary = [
-  'We only collect what you send us — mainly your name, email, phone and message.',
+  'We only collect what you send us, mainly your name, email, phone and message.',
   'We use it to reply to you and deliver the services you ask for.',
   'We never sell your data or use it for advertising.',
   'You can ask to see, correct or delete your data at any time.',

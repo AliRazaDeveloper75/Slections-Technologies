@@ -53,7 +53,7 @@ export default function Services() {
               All-In-One <span className="text-gradient">IT Services</span>
             </m.h1>
             <m.p variants={fadeUp} className="max-w-2xl mx-auto text-slate-400 text-lg leading-relaxed">
-              From websites and mobile apps to digital marketing, AI chatbots, and graphic design — we are the only IT partner your business needs.
+              From websites and mobile apps to digital marketing, AI chatbots, and graphic design, we are the only IT partner your business needs.
             </m.p>
           </m.div>
         </div>

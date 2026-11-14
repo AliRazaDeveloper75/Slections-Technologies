@@ -1,6 +1,8 @@
+import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
+import RichText from './RichText'
 import { m } from 'framer-motion'
-import { HiArrowRight, HiCheck, HiX, HiOutlineShieldCheck, HiOutlineBadgeCheck, HiOutlineSupport } from 'react-icons/hi'
+import { HiArrowRight, HiCheck, HiX, HiOutlineClock, HiOutlineShieldCheck, HiOutlineBadgeCheck, HiOutlineSupport } from 'react-icons/hi'
 import { FaStar, FaWhatsapp, FaMedal, FaCrown, FaGem } from 'react-icons/fa'
 
 const fadeUp = {
@@ -21,11 +23,98 @@ function Orb({ className }) {
   return <div className={`absolute rounded-full blur-3xl opacity-20 pointer-events-none ${className}`} />
 }
 
+// ─── Limited-time launch offer ─────────────────────────────────────────
+// Edit the end date / regular prices here. When the deadline passes the countdown
+// disappears and every card switches to its regular price automatically.
+export const OFFER = {
+  endsAt: '2026-11-30T23:59:59Z', // 30 November, end of day UK time (GMT)
+  endLabel: '30 November',
+  title: 'Launch Offer: First 100 New Customers',
+}
+
+const msLeft = () => new Date(OFFER.endsAt).getTime() - Date.now()
+
+// Pre-rendered HTML always shows the offer; the browser then corrects it if the offer has ended
+export function useOffer() {
+  const [left, setLeft] = useState(null)
+  useEffect(() => {
+    setLeft(msLeft())
+    const id = setInterval(() => setLeft(msLeft()), 1000)
+    return () => clearInterval(id)
+  }, [])
+  return { active: left === null || left > 0, left }
+}
+
+const pad = (n) => String(n).padStart(2, '0')
+
+export const money = (n) => `$${n.toLocaleString('en-US')}`
+
+function OfferCountdown({ left }) {
+  const total = left === null ? null : Math.max(0, Math.floor(left / 1000))
+  const units = [
+    { label: 'Days', value: total === null ? '--' : pad(Math.floor(total / 86400)) },
+    { label: 'Hours', value: total === null ? '--' : pad(Math.floor((total % 86400) / 3600)) },
+    { label: 'Mins', value: total === null ? '--' : pad(Math.floor((total % 3600) / 60)) },
+    { label: 'Secs', value: total === null ? '--' : pad(total % 60) },
+  ]
+  return (
+    <div className="relative max-w-6xl mx-auto mb-16 overflow-hidden rounded-3xl bg-gradient-to-br from-navy via-[#13286b] to-brand-blue p-5 sm:p-8 lg:p-10 shadow-2xl shadow-brand-blue/20">
+      <div className="absolute inset-0 hero-grid opacity-20 pointer-events-none" />
+      <div className="absolute -top-20 -right-20 w-64 h-64 rounded-full bg-brand-cyan/30 blur-3xl pointer-events-none" />
+
+      <div className="relative grid gap-8 lg:grid-cols-[1fr_auto] lg:items-center">
+        {/* Offer details */}
+        <div className="text-center lg:text-left">
+          <span className="inline-flex items-center gap-1.5 mb-4 px-3 py-1 rounded-full bg-red-500 text-white text-[11px] font-bold tracking-wider uppercase shadow-lg shadow-red-500/30">
+            <HiOutlineClock className="w-3.5 h-3.5" /> Limited Time Offer
+          </span>
+          <p className="text-2xl sm:text-3xl font-extrabold text-white leading-tight">
+            Save up to <span className="text-brand-cyan">45%</span> on every plan
+          </p>
+          <p className="mt-2 text-sm sm:text-base text-blue-100 leading-relaxed">
+            Exclusive launch pricing for our first 100 new customers. Ends {OFFER.endLabel} or when all spots are taken.
+          </p>
+          <ul className="mt-5 flex flex-wrap justify-center lg:justify-start gap-x-5 gap-y-2 text-sm text-white/90">
+            {['All 3 plans included', 'Only 100 spots', 'No setup fees'].map((t) => (
+              <li key={t} className="inline-flex items-center gap-1.5">
+                <span className="w-5 h-5 rounded-full bg-brand-cyan/20 text-brand-cyan flex items-center justify-center">
+                  <HiCheck className="w-3.5 h-3.5" />
+                </span>
+                {t}
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        {/* Countdown */}
+        <div className="w-full lg:w-auto">
+          <p className="mb-3 text-center text-xs font-semibold tracking-widest uppercase text-blue-100">Offer ends in</p>
+          <div className="grid grid-cols-4 gap-2 sm:gap-3 max-w-md mx-auto" role="timer" aria-label={`Offer ends ${OFFER.endLabel}`}>
+            {units.map((u) => (
+              <div key={u.label} className="flex flex-col items-center justify-center rounded-2xl bg-white text-center py-3 sm:py-4 sm:min-w-[92px] shadow-lg shadow-black/20">
+                <span className="text-3xl sm:text-4xl font-extrabold text-navy tabular-nums leading-none">{u.value}</span>
+                <span className="mt-1.5 text-[10px] sm:text-xs font-bold tracking-widest uppercase text-slate-500">{u.label}</span>
+              </div>
+            ))}
+          </div>
+          <Link
+            to="/contact"
+            className="mt-4 flex items-center justify-center gap-2 w-full max-w-md mx-auto px-6 py-3.5 rounded-xl bg-gradient-to-r from-brand-cyan to-brand-blue text-white font-bold shadow-lg shadow-brand-cyan/30 hover:opacity-95 transition-opacity"
+          >
+            Claim Your Spot <HiArrowRight />
+          </Link>
+        </div>
+      </div>
+    </div>
+  )
+}
+
 export const growthPlans = [
   {
     name: 'Silver Plan',
     icon: FaMedal,
     price: 249,
+    regularPrice: 450,
     tagline: 'Everything a small business needs to get online and start growing.',
     badge: 'Starter',
     theme: {
@@ -38,9 +127,9 @@ export const growthPlans = [
       button: 'bg-gradient-to-r from-slate-700 to-slate-900 text-white shadow-lg shadow-slate-500/30 hover:from-slate-800 hover:to-black',
     },
     groups: [
-      { title: 'Website', items: ['Business website — up to 5 pages', 'Mobile responsive design', 'WhatsApp button & contact form'] },
-      { title: 'SEO', items: ['On-page SEO for up to 5 pages', 'Up to 10 SEO keywords tracked', 'Meta titles & descriptions setup'] },
-      { title: 'Marketing', items: ['Google Business Profile setup', '8 social media posts / month'] },
+      { title: 'Website', items: ['[Business website](/services/web-development): up to 5 pages', 'Mobile responsive design', 'WhatsApp button & contact form'] },
+      { title: 'SEO', items: ['[On-page SEO](/services/seo) for up to 5 pages', 'Up to 10 SEO keywords tracked', 'Meta titles & descriptions setup'] },
+      { title: 'Marketing', items: ['Google Business Profile setup', '8 [social media posts](/services/digital-marketing) / month'] },
     ],
     excluded: ['Paid ads management', 'AI chatbot & automation'],
   },
@@ -48,13 +137,14 @@ export const growthPlans = [
     name: 'Gold Plan',
     icon: FaCrown,
     price: 449,
-    tagline: 'Website, SEO, ads and an AI chatbot — built to generate leads.',
+    regularPrice: 799,
+    tagline: 'Website, SEO, ads and an AI chatbot, built to generate leads.',
     popular: true,
     groups: [
-      { title: 'Website', items: ['Business website — up to 10 pages', 'Blog / CMS for easy updates', 'Speed & performance optimisation'] },
-      { title: 'SEO', items: ['Up to 20 SEO keywords tracked', 'URL structure & canonical review', 'Local directory submissions'] },
-      { title: 'Marketing', items: ['16 social media posts / month', 'Meta or Google Ads management'] },
-      { title: 'AI & Automation', items: ['AI website chatbot for FAQs & lead capture'] },
+      { title: 'Website', items: ['[Business website](/services/web-development): up to 10 pages', 'Blog / CMS for easy updates', 'Speed & performance optimisation'] },
+      { title: 'SEO', items: ['Up to 20 [SEO keywords](/services/seo) tracked', 'URL structure & canonical review', 'Local directory submissions'] },
+      { title: 'Marketing', items: ['16 social media posts / month', '[Meta or Google Ads management](/services/meta-google-ads)'] },
+      { title: 'AI & Automation', items: ['[AI website chatbot](/services/ai-chatbot-development) for FAQs & lead capture'] },
     ],
     excluded: ['CRM & workflow automation'],
   },
@@ -62,6 +152,7 @@ export const growthPlans = [
     name: 'Platinum Plan',
     icon: FaGem,
     price: 849,
+    regularPrice: 1499,
     tagline: 'A complete digital growth engine with advanced AI automation.',
     badge: 'Best Value',
     theme: {
@@ -74,10 +165,10 @@ export const growthPlans = [
       button: 'bg-gradient-to-r from-violet-600 to-fuchsia-600 text-white shadow-lg shadow-violet-500/30 hover:from-violet-700 hover:to-fuchsia-700',
     },
     groups: [
-      { title: 'Website', items: ['Website or e-commerce store — up to 40 pages', 'Custom features & integrations'] },
-      { title: 'SEO', items: ['Up to 50 SEO keywords tracked', 'Competitor & keyword gap analysis', 'Internal linking & content optimisation'] },
-      { title: 'Marketing', items: ['Full social media management', 'Meta + Google Ads with A/B testing'] },
-      { title: 'AI & Automation', items: ['AI chatbot + WhatsApp automation', 'CRM integration & lead automation workflows', 'Dedicated account manager & priority support'] },
+      { title: 'Website', items: ['Website or [e-commerce store](/services/ecommerce-solutions): up to 40 pages', 'Custom features & integrations'] },
+      { title: 'SEO', items: ['Up to 50 [SEO keywords](/services/seo) tracked', 'Competitor & keyword gap analysis', 'Internal linking & content optimisation'] },
+      { title: 'Marketing', items: ['Full [social media management](/services/digital-marketing)', 'Meta + Google Ads with A/B testing'] },
+      { title: 'AI & Automation', items: ['AI chatbot + [WhatsApp automation](/services/ai-automation)', '[CRM integration](/services/crm-development) & lead automation workflows', 'Dedicated account manager & priority support'] },
     ],
     excluded: [],
   },
@@ -86,6 +177,7 @@ export const growthPlans = [
 export default function PricingPlans({ showHeader = true }) {
   // Without the section's own h2, plan names are the next heading level below the page h1
   const PlanHeading = showHeader ? 'h3' : 'h2'
+  const { active: offerOn, left } = useOffer()
 
   return (
     <section className="py-24 bg-gradient-to-b from-white via-surface to-white relative overflow-hidden">
@@ -108,11 +200,11 @@ export default function PricingPlans({ showHeader = true }) {
               Growth Packages
             </m.span>
             <m.h2 variants={fadeUp} className="text-3xl sm:text-4xl font-extrabold text-navy mb-4 leading-tight">
-              Website, Marketing & SEO — <span className="text-gradient">All in One Plan</span>
+              Website, Marketing & SEO: <span className="text-gradient">All in One Plan</span>
             </m.h2>
             <m.p variants={fadeUp} className="text-slate-500 text-base leading-relaxed mb-4">
               Stop juggling multiple agencies. Each package combines a professional website, SEO, digital
-              marketing and smart AI automation — so your business grows on every channel.
+              marketing and smart AI automation, so your business grows on every channel.
             </m.p>
             <m.div variants={fadeUp}>
               <Link to="/pricing" className="inline-flex items-center gap-1.5 text-brand-blue font-semibold text-sm hover:gap-2.5 transition-all">
@@ -121,6 +213,8 @@ export default function PricingPlans({ showHeader = true }) {
             </m.div>
           </m.div>
         )}
+
+        {offerOn && <OfferCountdown left={left} />}
 
         <m.div
           initial="hidden"
@@ -182,12 +276,37 @@ export default function PricingPlans({ showHeader = true }) {
                     {plan.tagline}
                   </p>
 
-                  <div className="relative flex items-baseline gap-1">
-                    <span className={`text-2xl font-bold self-start mt-2 ${dark ? 'text-slate-300' : 'text-slate-400'}`}>$</span>
-                    <span className={`text-6xl font-extrabold tracking-tight ${dark ? 'text-white' : 'text-navy'}`}>{plan.price}</span>
-                    <span className={`text-sm font-medium ${dark ? 'text-slate-300' : 'text-slate-500'}`}>/month</span>
+                  <div className="relative mb-6">
+                    {offerOn && (
+                      <div className="flex flex-wrap items-center gap-2 mb-2">
+                        <span className={`text-sm ${dark ? 'text-slate-400' : 'text-slate-500'}`}>
+                          Regular <span className="font-bold line-through decoration-red-500 decoration-2">{money(plan.regularPrice)}</span>
+                        </span>
+                        <span className="px-2 py-0.5 rounded-full bg-red-500 text-white text-[11px] font-bold tracking-wide">
+                          SAVE {Math.round((1 - plan.price / plan.regularPrice) * 100)}%
+                        </span>
+                      </div>
+                    )}
+                    <div className="flex items-baseline gap-1">
+                      <span className={`text-2xl font-bold self-start mt-2 ${dark ? 'text-slate-300' : 'text-slate-400'}`}>$</span>
+                      <span className={`text-5xl lg:text-6xl font-extrabold tracking-tight ${dark ? 'text-white' : 'text-navy'}`}>
+                        {(offerOn ? plan.price : plan.regularPrice).toLocaleString('en-US')}
+                      </span>
+                      <span className={`text-sm font-medium ${dark ? 'text-slate-300' : 'text-slate-500'}`}>/month</span>
+                    </div>
+                    {offerOn ? (
+                      <div className={`mt-3 flex items-center justify-between gap-2 rounded-xl px-3 py-2 text-xs font-semibold ${
+                        dark ? 'bg-white/10 text-brand-cyan' : 'bg-emerald-50 text-emerald-700'
+                      }`}>
+                        <span>You save {money(plan.regularPrice - plan.price)}/month</span>
+                        <span className={`inline-flex items-center gap-1 ${dark ? 'text-slate-300' : 'text-slate-500'}`}>
+                          <HiOutlineClock className="w-3.5 h-3.5" /> Ends {OFFER.endLabel}
+                        </span>
+                      </div>
+                    ) : (
+                      <p className="text-xs mt-1 text-slate-400">Billed monthly</p>
+                    )}
                   </div>
-                  <p className="relative text-xs mt-1 mb-6 text-slate-400">Billed monthly</p>
 
                   <div className={`relative h-px mb-6 ${dark ? 'bg-white/10' : 'bg-slate-200'}`} />
 
@@ -207,7 +326,14 @@ export default function PricingPlans({ showHeader = true }) {
                               >
                                 <HiCheck className="w-3.5 h-3.5" />
                               </span>
-                              <span className={dark ? 'text-slate-200' : 'text-slate-700'}>{f}</span>
+                              <span className={dark ? 'text-slate-200' : 'text-slate-700'}>
+                                <RichText
+                                  text={f}
+                                  linkClassName={`font-semibold underline underline-offset-2 transition-colors ${
+                                    dark ? 'text-white decoration-brand-cyan/50 hover:text-brand-cyan' : 'text-navy decoration-brand-blue/30 hover:text-brand-blue'
+                                  }`}
+                                />
+                              </span>
                             </li>
                           ))}
                         </ul>
@@ -240,7 +366,7 @@ export default function PricingPlans({ showHeader = true }) {
                         : t.button
                     }`}
                   >
-                    Get Started <HiArrowRight className="transition-transform group-hover:translate-x-1" />
+                    {offerOn ? 'Claim Offer Price' : 'Get Started'} <HiArrowRight className="transition-transform group-hover:translate-x-1" />
                   </Link>
                 </div>
               </m.div>

@@ -17,7 +17,7 @@ const app = (
   </React.StrictMode>
 )
 
-// Pages are pre-rendered at build time — hydrate that HTML; fall back to a fresh render in dev
+// Pages are pre-rendered at build time - hydrate that HTML; fall back to a fresh render in dev
 // (dev serves the raw template, where #root only holds the <!--app-html--> placeholder comment)
 if (container.firstElementChild) {
   ReactDOM.hydrateRoot(container, app)
